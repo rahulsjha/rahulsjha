@@ -31,16 +31,6 @@
 <!--Work Experience Section-->
 <h2 align="center">💼 Work Experience 💼</h2>
 
-<h3><strong>OddSup</strong></h3>
-<p><em>September 2023 - present | Agentic & Generative AI Engineer</em></p>
-<ul>
-  <li>Built and maintained applications that actually work across browsers, reaching 15k+ monthly users. React components, mobile-first designs, the stuff users see and touch</li>
-  <li>Designed backend APIs that don't leak secrets (proper auth, validation) and can handle growth without falling over (MongoDB aggregations, query optimization)</li>
-  <li>Shipped forecasting pipelines using Python + scikit-learn. Took business problems (demand prediction, sentiment analysis) and turned them into production ML systems</li>
-  <li>Worked through the entire lifecycle — from understanding what customers actually need to deploying it and keeping it running. Got comfortable with both the shiny new code and the mess of production systems</li>
-  <li>Got comfortable with ambiguity. Early-stage startup meant wearing multiple hats, shipping fast, and iterating based on real usage</li>
-</ul>
-
 <br />
 
 ---
