@@ -54,158 +54,193 @@ I build production backend services, data pipelines and AI agents. Most recently
 | **Ray** | ray | [1 merged](https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Aray-project&type=pullrequests) |
 | **ZITADEL** | passwap | [1 merged](https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Azitadel&type=pullrequests) |
 
-### Merged PRs by organisation
+## 🏢 Merged PRs by organisation
 
-#### ClickHouse · 22 merged
+<h3><img src="https://github.com/ClickHouse.png?size=60" width="28" align="top"/> ClickHouse &nbsp;<sub>22 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AClickHouse&type=pullrequests">view all</a></sub></h3>
 
-- `loom` [Ruby SDK: a token provider resent once on a 401, and ~/.loom/token](https://github.com/ClickHouse/loom/pull/1697) · 2026-11-30
-- `nerve` [Web chat: a message queued while the socket is down is never dropped from the queue](https://github.com/ClickHouse/nerve/pull/756) · 2026-11-27
-- `loom` [Ruby SDK: opt-in logging with the same lines and redaction as the TS and Python SDKs](https://github.com/ClickHouse/loom/pull/1624) · 2026-11-27
-- `spark-clickhouse-connector` [fix(read): render pushed-down timestamp filters in the catalog time zone](https://github.com/ClickHouse/spark-clickhouse-connector/pull/609) · 2026-11-26
-- `loom` [Ruby SDK: cursor pagination over the rows and results page shapes](https://github.com/ClickHouse/loom/pull/1296) · 2026-11-24
-- `loom` [Namespaces in your org search the server past a full page and draw 50 rows first](https://github.com/ClickHouse/loom/pull/1121) · 2026-11-23
-- `loom` [Ruby SDK methods and error classes generated from the op registry](https://github.com/ClickHouse/loom/pull/1127) · 2026-11-22
-- `loom` [sdk/java: LangChain4j and Spring AI chat memory on Loom conversations](https://github.com/ClickHouse/loom/pull/1120) · 2026-11-22
-- `loom` [A tree-less Thrift IDL lane in the code index](https://github.com/ClickHouse/loom/pull/760) · 2026-11-21
-- `loom` [loom install --client opencode writes OpenCode's MCP entry](https://github.com/ClickHouse/loom/pull/986) · 2026-11-21
-- `loom` [DSPy retrievers over Loom knowledge and memory search](https://github.com/ClickHouse/loom/pull/1049) · 2026-11-20
-- `loom` [Example: search two Markdown documents with citations, and abstain on an off-topic query](https://github.com/ClickHouse/loom/pull/988) · 2026-11-20
-- `loom` [Example: per-user memory for a support agent, with one user erased](https://github.com/ClickHouse/loom/pull/989) · 2026-11-19
-- `loom` [tests: a property oracle and an Atheris harness for the code tokenizer](https://github.com/ClickHouse/loom/pull/985) · 2026-11-19
-- `loom` [sdk/java: a minimal Java client for the memory ops](https://github.com/ClickHouse/loom/pull/983) · 2026-11-19
-- `loom` [The code index reads Lua files with a tree-less lane](https://github.com/ClickHouse/loom/pull/743) · 2026-11-18
-- `loom` [loom install --client gemini writes Gemini CLI's MCP entry](https://github.com/ClickHouse/loom/pull/744) · 2026-11-18
-- `loom` [Namespaces and sharing shows a memory.copy_to call](https://github.com/ClickHouse/loom/pull/738) · 2026-11-16
-- `loom` [The autonomous-agents use case names procedures](https://github.com/ClickHouse/loom/pull/739) · 2026-11-16
-- `loom` [The run detail dialog copies the whole run id and session id](https://github.com/ClickHouse/loom/pull/698) · 2026-11-16
-- `loom` [DiffView has a test of what it shows](https://github.com/ClickHouse/loom/pull/700) · 2026-11-16
-- `loom` [A failed read of the document sources shows its request id and a Retry](https://github.com/ClickHouse/loom/pull/699) · 2026-11-16
+| Repo | Pull request | Merged |
+|---|---|---|
+| `loom` | [Ruby SDK: a token provider resent once on a 401, and ~/.loom/token](https://github.com/ClickHouse/loom/pull/1697) | 2026-11-30 |
+| `nerve` | [Web chat: a message queued while the socket is down is never dropped from the queue](https://github.com/ClickHouse/nerve/pull/756) | 2026-11-27 |
+| `loom` | [Ruby SDK: opt-in logging with the same lines and redaction as the TS and Python SDKs](https://github.com/ClickHouse/loom/pull/1624) | 2026-11-27 |
+| `spark-clickhouse-connector` | [fix(read): render pushed-down timestamp filters in the catalog time zone](https://github.com/ClickHouse/spark-clickhouse-connector/pull/609) | 2026-11-26 |
+| `loom` | [Ruby SDK: cursor pagination over the rows and results page shapes](https://github.com/ClickHouse/loom/pull/1296) | 2026-11-24 |
+| `loom` | [Namespaces in your org search the server past a full page and draw 50 rows first](https://github.com/ClickHouse/loom/pull/1121) | 2026-11-23 |
+| `loom` | [Ruby SDK methods and error classes generated from the op registry](https://github.com/ClickHouse/loom/pull/1127) | 2026-11-22 |
+| `loom` | [sdk/java: LangChain4j and Spring AI chat memory on Loom conversations](https://github.com/ClickHouse/loom/pull/1120) | 2026-11-22 |
+| `loom` | [A tree-less Thrift IDL lane in the code index](https://github.com/ClickHouse/loom/pull/760) | 2026-11-21 |
+| `loom` | [loom install --client opencode writes OpenCode's MCP entry](https://github.com/ClickHouse/loom/pull/986) | 2026-11-21 |
+| `loom` | [DSPy retrievers over Loom knowledge and memory search](https://github.com/ClickHouse/loom/pull/1049) | 2026-11-20 |
+| `loom` | [Example: search two Markdown documents with citations, and abstain on an off-topic query](https://github.com/ClickHouse/loom/pull/988) | 2026-11-20 |
+| `loom` | [Example: per-user memory for a support agent, with one user erased](https://github.com/ClickHouse/loom/pull/989) | 2026-11-19 |
+| `loom` | [tests: a property oracle and an Atheris harness for the code tokenizer](https://github.com/ClickHouse/loom/pull/985) | 2026-11-19 |
+| `loom` | [sdk/java: a minimal Java client for the memory ops](https://github.com/ClickHouse/loom/pull/983) | 2026-11-19 |
+| `loom` | [The code index reads Lua files with a tree-less lane](https://github.com/ClickHouse/loom/pull/743) | 2026-11-18 |
+| `loom` | [loom install --client gemini writes Gemini CLI's MCP entry](https://github.com/ClickHouse/loom/pull/744) | 2026-11-18 |
+| `loom` | [Namespaces and sharing shows a memory.copy_to call](https://github.com/ClickHouse/loom/pull/738) | 2026-11-16 |
+| `loom` | [The autonomous-agents use case names procedures](https://github.com/ClickHouse/loom/pull/739) | 2026-11-16 |
+| `loom` | [The run detail dialog copies the whole run id and session id](https://github.com/ClickHouse/loom/pull/698) | 2026-11-16 |
+| `loom` | [DiffView has a test of what it shows](https://github.com/ClickHouse/loom/pull/700) | 2026-11-16 |
+| `loom` | [A failed read of the document sources shows its request id and a Retry](https://github.com/ClickHouse/loom/pull/699) | 2026-11-16 |
 
-#### Jenkins · 19 merged
+<h3><img src="https://github.com/jenkinsci.png?size=60" width="28" align="top"/> Jenkins &nbsp;<sub>19 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Ajenkinsci&type=pullrequests">view all</a></sub></h3>
 
-- `docker-plugin` [Add read-only root filesystem option to Docker templates](https://github.com/jenkinsci/docker-plugin/pull/1385) · 2026-12-09
-- `analysis-model` [Enable mutation testing with PIT for the model classes](https://github.com/jenkinsci/analysis-model/pull/1628) · 2026-12-07
-- `pipeline-graph-view-plugin` [Show only the tail of the build log in the console card for runs without stages](https://github.com/jenkinsci/pipeline-graph-view-plugin/pull/1599) · 2026-12-06
-- `credentials-plugin` [Wrap credential names on words and keep the scope badge on one line](https://github.com/jenkinsci/credentials-plugin/pull/1110) · 2026-12-06
-- `chucknorris-plugin` [Add global settings: enable for all jobs, image size and fact only](https://github.com/jenkinsci/chucknorris-plugin/pull/339) · 2026-12-05
-- `implied-labels-plugin` [Use the Manage Jenkins settings page layout for label implications](https://github.com/jenkinsci/implied-labels-plugin/pull/375) · 2026-12-04
-- `label-linked-jobs-plugin` [Add properties files for the plugin's UI strings (i18n)](https://github.com/jenkinsci/label-linked-jobs-plugin/pull/47) · 2026-12-03
-- `emotional-jenkins-plugin` [Show a nervous Mr. Jenkins while a build is running](https://github.com/jenkinsci/emotional-jenkins-plugin/pull/29) · 2026-12-03
-- `batch-control-plugin` [test(e2e): require the role-strategy REST snapshots in the H1 role checks](https://github.com/jenkinsci/batch-control-plugin/pull/186) · 2026-12-03
-- `label-linked-jobs-plugin` [Add Configuration as Code support for the global settings](https://github.com/jenkinsci/label-linked-jobs-plugin/pull/46) · 2026-12-02
-- `chucknorris-plugin` [Pick facts that match the build result](https://github.com/jenkinsci/chucknorris-plugin/pull/338) · 2026-12-02
-- `opentelemetry-agent-metrics-plugin` [Read gauges through last_over_time in the dashboard's stat and gauge panels](https://github.com/jenkinsci/opentelemetry-agent-metrics-plugin/pull/148) · 2026-11-29
-- `chucknorris-plugin` [Add quiet and showImage options to the chuckNorris step](https://github.com/jenkinsci/chucknorris-plugin/pull/335) · 2026-11-28
-- `emotional-jenkins-plugin` [Add help text for the Emotional Jenkins post-build action](https://github.com/jenkinsci/emotional-jenkins-plugin/pull/27) · 2026-11-28
-- `chucknorris-plugin` [Add a New fact button to the job page](https://github.com/jenkinsci/chucknorris-plugin/pull/334) · 2026-11-28
-- `emotional-jenkins-plugin` [Test that a build record from version 1.2 still loads](https://github.com/jenkinsci/emotional-jenkins-plugin/pull/26) · 2026-11-28
-- `label-linked-jobs-plugin` [Add a Label Linked Jobs page under Manage Jenkins](https://github.com/jenkinsci/label-linked-jobs-plugin/pull/45) · 2026-11-28
-- `chucknorris-plugin` [Let administrators add their own facts](https://github.com/jenkinsci/chucknorris-plugin/pull/333) · 2026-11-25
-- `chucknorris-plugin` [Expose the fact and mood in the REST API](https://github.com/jenkinsci/chucknorris-plugin/pull/332) · 2026-11-24
+| Repo | Pull request | Merged |
+|---|---|---|
+| `docker-plugin` | [Add read-only root filesystem option to Docker templates](https://github.com/jenkinsci/docker-plugin/pull/1385) | 2026-12-09 |
+| `analysis-model` | [Enable mutation testing with PIT for the model classes](https://github.com/jenkinsci/analysis-model/pull/1628) | 2026-12-07 |
+| `pipeline-graph-view-plugin` | [Show only the tail of the build log in the console card for runs without stages](https://github.com/jenkinsci/pipeline-graph-view-plugin/pull/1599) | 2026-12-06 |
+| `credentials-plugin` | [Wrap credential names on words and keep the scope badge on one line](https://github.com/jenkinsci/credentials-plugin/pull/1110) | 2026-12-06 |
+| `chucknorris-plugin` | [Add global settings: enable for all jobs, image size and fact only](https://github.com/jenkinsci/chucknorris-plugin/pull/339) | 2026-12-05 |
+| `implied-labels-plugin` | [Use the Manage Jenkins settings page layout for label implications](https://github.com/jenkinsci/implied-labels-plugin/pull/375) | 2026-12-04 |
+| `label-linked-jobs-plugin` | [Add properties files for the plugin's UI strings (i18n)](https://github.com/jenkinsci/label-linked-jobs-plugin/pull/47) | 2026-12-03 |
+| `emotional-jenkins-plugin` | [Show a nervous Mr. Jenkins while a build is running](https://github.com/jenkinsci/emotional-jenkins-plugin/pull/29) | 2026-12-03 |
+| `batch-control-plugin` | [test(e2e): require the role-strategy REST snapshots in the H1 role checks](https://github.com/jenkinsci/batch-control-plugin/pull/186) | 2026-12-03 |
+| `label-linked-jobs-plugin` | [Add Configuration as Code support for the global settings](https://github.com/jenkinsci/label-linked-jobs-plugin/pull/46) | 2026-12-02 |
+| `chucknorris-plugin` | [Pick facts that match the build result](https://github.com/jenkinsci/chucknorris-plugin/pull/338) | 2026-12-02 |
+| `opentelemetry-agent-metrics-plugin` | [Read gauges through last_over_time in the dashboard's stat and gauge panels](https://github.com/jenkinsci/opentelemetry-agent-metrics-plugin/pull/148) | 2026-11-29 |
+| `chucknorris-plugin` | [Add quiet and showImage options to the chuckNorris step](https://github.com/jenkinsci/chucknorris-plugin/pull/335) | 2026-11-28 |
+| `emotional-jenkins-plugin` | [Add help text for the Emotional Jenkins post-build action](https://github.com/jenkinsci/emotional-jenkins-plugin/pull/27) | 2026-11-28 |
+| `chucknorris-plugin` | [Add a New fact button to the job page](https://github.com/jenkinsci/chucknorris-plugin/pull/334) | 2026-11-28 |
+| `emotional-jenkins-plugin` | [Test that a build record from version 1.2 still loads](https://github.com/jenkinsci/emotional-jenkins-plugin/pull/26) | 2026-11-28 |
+| `label-linked-jobs-plugin` | [Add a Label Linked Jobs page under Manage Jenkins](https://github.com/jenkinsci/label-linked-jobs-plugin/pull/45) | 2026-11-28 |
+| `chucknorris-plugin` | [Let administrators add their own facts](https://github.com/jenkinsci/chucknorris-plugin/pull/333) | 2026-11-25 |
+| `chucknorris-plugin` | [Expose the fact and mood in the REST API](https://github.com/jenkinsci/chucknorris-plugin/pull/332) | 2026-11-24 |
 
-#### OWASP · 18 merged
+<h3><img src="https://github.com/OWASP.png?size=60" width="28" align="top"/> OWASP &nbsp;<sub>18 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AOWASP&type=pullrequests">view all</a></sub></h3>
 
-- `Agentic-Evidence` [docs(research): map ACS v0.1.0 decisions to evidence records (#15)](https://github.com/OWASP/Agentic-Evidence/pull/28) · 2026-12-06
-- `legacy2mcp` [feat(security): per-role tool patterns for each adapter](https://github.com/OWASP/legacy2mcp/pull/192) · 2026-12-03
-- `owasp-ctf-in-a-box` [fix(web): say the reference fixes are public, explain Play solo, warn on a hint threshold no board meets](https://github.com/OWASP/owasp-ctf-in-a-box/pull/841) · 2026-12-02
-- `legacy2mcp` [feat(queue): add a RabbitMQ queue adapter with peek and publish tools](https://github.com/OWASP/legacy2mcp/pull/147) · 2026-12-01
-- `legacy2mcp` [feat(security): per-adapter tool patterns and caller roles in the audit log](https://github.com/OWASP/legacy2mcp/pull/148) · 2026-11-30
-- `legacy2mcp` [feat(db): call allowlisted Postgres stored procedures](https://github.com/OWASP/legacy2mcp/pull/143) · 2026-11-30
-- `legacy2mcp` [ci: add ruff lint check (#16)](https://github.com/OWASP/legacy2mcp/pull/142) · 2026-11-30
-- `legacy2mcp` [fix: name only the saved file in --html-file descriptions](https://github.com/OWASP/legacy2mcp/pull/56) · 2026-11-29
-- `legacy2mcp` [feat: legacy2mcp run over Streamable HTTP, localhost by default](https://github.com/OWASP/legacy2mcp/pull/48) · 2026-11-28
-- `legacy2mcp` [feat: init --db-dialect builds a db config from a live database's tables](https://github.com/OWASP/legacy2mcp/pull/47) · 2026-11-28
-- `legacy2mcp` [feat: discover/init --html-file reads a saved HTML page](https://github.com/OWASP/legacy2mcp/pull/46) · 2026-11-28
-- `www-community` [GSoC 2026: name the OWASP BLT repo in the merged-PRs note](https://github.com/OWASP/www-community/pull/1392) · 2026-11-28
-- `owasp-ctf-in-a-box` [docs(aws): handle a cache security group attached outside Terraform](https://github.com/OWASP/owasp-ctf-in-a-box/pull/840) · 2026-11-27
-- `www-project-threatatlas` [feat: import and export CycloneDX TM-BOM (experimental)](https://github.com/OWASP/www-project-threatatlas/pull/58) · 2026-11-27
-- `OWASP-Hunting` [docs(community): add issue forms, a code of conduct and security scope](https://github.com/OWASP/OWASP-Hunting/pull/134) · 2026-11-26
-- `OWASP-Hunting` [feat(payloads): add category group jump links to the Payloads index](https://github.com/OWASP/OWASP-Hunting/pull/132) · 2026-11-26
-- `OWASP-Hunting` [feat(search): highlight matched text in search results](https://github.com/OWASP/OWASP-Hunting/pull/133) · 2026-11-26
-- `owasp-ctf-in-a-box` [fix(aws): take a final ElastiCache snapshot on destroy](https://github.com/OWASP/owasp-ctf-in-a-box/pull/830) · 2026-11-26
+| Repo | Pull request | Merged |
+|---|---|---|
+| `Agentic-Evidence` | [docs(research): map ACS v0.1.0 decisions to evidence records (#15)](https://github.com/OWASP/Agentic-Evidence/pull/28) | 2026-12-06 |
+| `legacy2mcp` | [feat(security): per-role tool patterns for each adapter](https://github.com/OWASP/legacy2mcp/pull/192) | 2026-12-03 |
+| `owasp-ctf-in-a-box` | [fix(web): say the reference fixes are public, explain Play solo, warn on a hint threshold no board meets](https://github.com/OWASP/owasp-ctf-in-a-box/pull/841) | 2026-12-02 |
+| `legacy2mcp` | [feat(queue): add a RabbitMQ queue adapter with peek and publish tools](https://github.com/OWASP/legacy2mcp/pull/147) | 2026-12-01 |
+| `legacy2mcp` | [feat(security): per-adapter tool patterns and caller roles in the audit log](https://github.com/OWASP/legacy2mcp/pull/148) | 2026-11-30 |
+| `legacy2mcp` | [feat(db): call allowlisted Postgres stored procedures](https://github.com/OWASP/legacy2mcp/pull/143) | 2026-11-30 |
+| `legacy2mcp` | [ci: add ruff lint check (#16)](https://github.com/OWASP/legacy2mcp/pull/142) | 2026-11-30 |
+| `legacy2mcp` | [fix: name only the saved file in --html-file descriptions](https://github.com/OWASP/legacy2mcp/pull/56) | 2026-11-29 |
+| `legacy2mcp` | [feat: legacy2mcp run over Streamable HTTP, localhost by default](https://github.com/OWASP/legacy2mcp/pull/48) | 2026-11-28 |
+| `legacy2mcp` | [feat: init --db-dialect builds a db config from a live database's tables](https://github.com/OWASP/legacy2mcp/pull/47) | 2026-11-28 |
+| `legacy2mcp` | [feat: discover/init --html-file reads a saved HTML page](https://github.com/OWASP/legacy2mcp/pull/46) | 2026-11-28 |
+| `www-community` | [GSoC 2026: name the OWASP BLT repo in the merged-PRs note](https://github.com/OWASP/www-community/pull/1392) | 2026-11-28 |
+| `owasp-ctf-in-a-box` | [docs(aws): handle a cache security group attached outside Terraform](https://github.com/OWASP/owasp-ctf-in-a-box/pull/840) | 2026-11-27 |
+| `www-project-threatatlas` | [feat: import and export CycloneDX TM-BOM (experimental)](https://github.com/OWASP/www-project-threatatlas/pull/58) | 2026-11-27 |
+| `OWASP-Hunting` | [docs(community): add issue forms, a code of conduct and security scope](https://github.com/OWASP/OWASP-Hunting/pull/134) | 2026-11-26 |
+| `OWASP-Hunting` | [feat(payloads): add category group jump links to the Payloads index](https://github.com/OWASP/OWASP-Hunting/pull/132) | 2026-11-26 |
+| `OWASP-Hunting` | [feat(search): highlight matched text in search results](https://github.com/OWASP/OWASP-Hunting/pull/133) | 2026-11-26 |
+| `owasp-ctf-in-a-box` | [fix(aws): take a final ElastiCache snapshot on destroy](https://github.com/OWASP/owasp-ctf-in-a-box/pull/830) | 2026-11-26 |
 
-#### Camunda · 8 merged
+<h3><img src="https://github.com/camunda.png?size=60" width="28" align="top"/> Camunda &nbsp;<sub>8 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Acamunda&type=pullrequests">view all</a></sub></h3>
 
-- `spm-cli` [test: name scratch dirs with a counter, not the wall clock](https://github.com/camunda/spm-cli/pull/206) · 2026-12-04
-- `camunda` [fix: provide a null task variable to task listener jobs](https://github.com/camunda/camunda/pull/70211) · 2026-12-01
-- `camunda` [test: wait for the element instances before deleting a process instance's history](https://github.com/camunda/camunda/pull/70687) · 2026-11-30
-- `camunda-docs` [docs(physical-tenants): single-tenant RDBMS startup retries an unreachable database](https://github.com/camunda/camunda-docs/pull/10809) · 2026-11-27
-- `connectors` [fix(inbound): refuse to activate with an unresolved secret reference](https://github.com/camunda/connectors/pull/10752) · 2026-11-24
-- `camunda-docs` [docs(self-managed): the Orchestration Cluster must accept Console's token audience](https://github.com/camunda/camunda-docs/pull/10811) · 2026-11-24
-- `api-test-generator` [feat(request-validation): oneOf none-match and ambiguous cases for nested body properties](https://github.com/camunda/api-test-generator/pull/830) · 2026-11-24
-- `camunda-docs` [fix(api): document 204 for the 8.8 delete resource endpoint](https://github.com/camunda/camunda-docs/pull/10768) · 2026-11-20
+| Repo | Pull request | Merged |
+|---|---|---|
+| `spm-cli` | [test: name scratch dirs with a counter, not the wall clock](https://github.com/camunda/spm-cli/pull/206) | 2026-12-04 |
+| `camunda` | [fix: provide a null task variable to task listener jobs](https://github.com/camunda/camunda/pull/70211) | 2026-12-01 |
+| `camunda` | [test: wait for the element instances before deleting a process instance's history](https://github.com/camunda/camunda/pull/70687) | 2026-11-30 |
+| `camunda-docs` | [docs(physical-tenants): single-tenant RDBMS startup retries an unreachable database](https://github.com/camunda/camunda-docs/pull/10809) | 2026-11-27 |
+| `connectors` | [fix(inbound): refuse to activate with an unresolved secret reference](https://github.com/camunda/connectors/pull/10752) | 2026-11-24 |
+| `camunda-docs` | [docs(self-managed): the Orchestration Cluster must accept Console's token audience](https://github.com/camunda/camunda-docs/pull/10811) | 2026-11-24 |
+| `api-test-generator` | [feat(request-validation): oneOf none-match and ambiguous cases for nested body properties](https://github.com/camunda/api-test-generator/pull/830) | 2026-11-24 |
+| `camunda-docs` | [fix(api): document 204 for the 8.8 delete resource endpoint](https://github.com/camunda/camunda-docs/pull/10768) | 2026-11-20 |
 
-#### Canonical · 7 merged
+<h3><img src="https://github.com/canonical.png?size=60" width="28" align="top"/> Canonical &nbsp;<sub>7 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Acanonical&type=pullrequests">view all</a></sub></h3>
 
-- `operator` [fix: make the consistency checker's type rules match Juju](https://github.com/canonical/operator/pull/2962) · 2026-12-08
-- `operator` [fix: keep the Pebble layer fields that ops doesn't model](https://github.com/canonical/operator/pull/2960) · 2026-12-07
-- `operator` [fix!: leave departed units out of `relation.units` in `ops.testing`](https://github.com/canonical/operator/pull/2961) · 2026-12-07
-- `operator` [ci: run the example charm unit tests with `ops` and `ops.testing` from the branch](https://github.com/canonical/operator/pull/2968) · 2026-11-30
-- `operator` [fix: treat a check threshold of 0 as unset in ops.testing, as Pebble does](https://github.com/canonical/operator/pull/2959) · 2026-11-30
-- `operator` [test: compare the ops-tracing OTLP/JSON output with the official encoder](https://github.com/canonical/operator/pull/2963) · 2026-11-30
-- `lpcli` [Replay recorded Launchpad responses in raw_read_domains tests with httpmock](https://github.com/canonical/lpcli/pull/88) · 2026-11-26
+| Repo | Pull request | Merged |
+|---|---|---|
+| `operator` | [fix: make the consistency checker's type rules match Juju](https://github.com/canonical/operator/pull/2962) | 2026-12-08 |
+| `operator` | [fix: keep the Pebble layer fields that ops doesn't model](https://github.com/canonical/operator/pull/2960) | 2026-12-07 |
+| `operator` | [fix!: leave departed units out of `relation.units` in `ops.testing`](https://github.com/canonical/operator/pull/2961) | 2026-12-07 |
+| `operator` | [ci: run the example charm unit tests with `ops` and `ops.testing` from the branch](https://github.com/canonical/operator/pull/2968) | 2026-11-30 |
+| `operator` | [fix: treat a check threshold of 0 as unset in ops.testing, as Pebble does](https://github.com/canonical/operator/pull/2959) | 2026-11-30 |
+| `operator` | [test: compare the ops-tracing OTLP/JSON output with the official encoder](https://github.com/canonical/operator/pull/2963) | 2026-11-30 |
+| `lpcli` | [Replay recorded Launchpad responses in raw_read_domains tests with httpmock](https://github.com/canonical/lpcli/pull/88) | 2026-11-26 |
 
-#### YugabyteDB · 4 merged
+<h3><img src="https://github.com/yugabyte.png?size=60" width="28" align="top"/> YugabyteDB &nbsp;<sub>4 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Ayugabyte&type=pullrequests">view all</a></sub></h3>
 
-- `yugabyte-db` [[#36703] Build: lint.py exits 1 when a linter runner raises](https://github.com/yugabyte/yugabyte-db/pull/38445) · 2026-12-10
-- `yugabyte-db` [[#36703] Build: lint.py compiles Perl-style (?&lt;name>) groups in a linter's regex](https://github.com/yugabyte/yugabyte-db/pull/38406) · 2026-12-02
-- `yugabyte-db` [[#38497] Build: lint: retry transient failures when downloading upstream files](https://github.com/yugabyte/yugabyte-db/pull/38598) · 2026-12-01
-- `yugabyte-db` [[#38397] YSQL: Ignore SIGINT in the notifications poller](https://github.com/yugabyte/yugabyte-db/pull/39020) · 2026-11-24
+| Repo | Pull request | Merged |
+|---|---|---|
+| `yugabyte-db` | [[#36703] Build: lint.py exits 1 when a linter runner raises](https://github.com/yugabyte/yugabyte-db/pull/38445) | 2026-12-10 |
+| `yugabyte-db` | [[#36703] Build: lint.py compiles Perl-style (?&lt;name>) groups in a linter's regex](https://github.com/yugabyte/yugabyte-db/pull/38406) | 2026-12-02 |
+| `yugabyte-db` | [[#38497] Build: lint: retry transient failures when downloading upstream files](https://github.com/yugabyte/yugabyte-db/pull/38598) | 2026-12-01 |
+| `yugabyte-db` | [[#38397] YSQL: Ignore SIGINT in the notifications poller](https://github.com/yugabyte/yugabyte-db/pull/39020) | 2026-11-24 |
 
-#### StaysUp · 3 merged
+<h3><img src="https://github.com/StaysUp.png?size=60" width="28" align="top"/> StaysUp &nbsp;<sub>3 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AStaysUp&type=pullrequests">view all</a></sub></h3>
 
-- `agentbus` [harness: add opencode, on an OpenRouter key](https://github.com/StaysUp/agentbus/pull/48) · 2026-11-22
-- `agentbus` [harness: suggest four more OpenRouter starter models](https://github.com/StaysUp/agentbus/pull/39) · 2026-11-21
-- `agentbus` [adapter/chatcompletions: read the OpenAI Chat Completions format](https://github.com/StaysUp/agentbus/pull/35) · 2026-11-21
+| Repo | Pull request | Merged |
+|---|---|---|
+| `agentbus` | [harness: add opencode, on an OpenRouter key](https://github.com/StaysUp/agentbus/pull/48) | 2026-11-22 |
+| `agentbus` | [harness: suggest four more OpenRouter starter models](https://github.com/StaysUp/agentbus/pull/39) | 2026-11-21 |
+| `agentbus` | [adapter/chatcompletions: read the OpenAI Chat Completions format](https://github.com/StaysUp/agentbus/pull/35) | 2026-11-21 |
 
-#### Elastic (Kibana) · 3 merged
+<h3><img src="https://github.com/elastic.png?size=60" width="28" align="top"/> Elastic (Kibana) &nbsp;<sub>3 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Aelastic&type=pullrequests">view all</a></sub></h3>
 
-- `kibana` [[Controls] Abort an options list's in-flight request when it unmounts](https://github.com/elastic/kibana/pull/307130) · 2026-11-26
-- `kibana` [[Fleet] Include the default Fleet Server host's SSL settings in agent policies](https://github.com/elastic/kibana/pull/307055) · 2026-11-26
-- `kibana` [[Fleet] Log package policies that fail to upgrade during package install](https://github.com/elastic/kibana/pull/307056) · 2026-11-24
+| Repo | Pull request | Merged |
+|---|---|---|
+| `kibana` | [[Controls] Abort an options list's in-flight request when it unmounts](https://github.com/elastic/kibana/pull/307130) | 2026-11-26 |
+| `kibana` | [[Fleet] Include the default Fleet Server host's SSL settings in agent policies](https://github.com/elastic/kibana/pull/307055) | 2026-11-26 |
+| `kibana` | [[Fleet] Log package policies that fail to upgrade during package install](https://github.com/elastic/kibana/pull/307056) | 2026-11-24 |
 
-#### NATS · 2 merged
+<h3><img src="https://github.com/nats-io.png?size=60" width="28" align="top"/> NATS &nbsp;<sub>2 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Anats-io&type=pullrequests">view all</a></sub></h3>
 
-- `nats.net` [tests: derive KV purge threshold from time since the delete](https://github.com/nats-io/nats.net/pull/1303) · 2026-11-25
-- `nats.net` [tests: hold the pull loop while the queued request's pin id changes](https://github.com/nats-io/nats.net/pull/1304) · 2026-11-25
+| Repo | Pull request | Merged |
+|---|---|---|
+| `nats.net` | [tests: derive KV purge threshold from time since the delete](https://github.com/nats-io/nats.net/pull/1303) | 2026-11-25 |
+| `nats.net` | [tests: hold the pull loop while the queued request's pin id changes](https://github.com/nats-io/nats.net/pull/1304) | 2026-11-25 |
 
-#### Twilio · 2 merged
+<h3><img src="https://github.com/twilio-labs.png?size=60" width="28" align="top"/> Twilio &nbsp;<sub>2 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Atwilio-labs&type=pullrequests">view all</a></sub></h3>
 
-- `twilio-mixologist` [fix(webhooks): check the Twilio signature on inbound messages](https://github.com/twilio-labs/twilio-mixologist/pull/280) · 2026-11-26
-- `twilio-mixologist` [fix(auth): fail closed when a *_LOGIN variable is unset](https://github.com/twilio-labs/twilio-mixologist/pull/279) · 2026-11-25
+| Repo | Pull request | Merged |
+|---|---|---|
+| `twilio-mixologist` | [fix(webhooks): check the Twilio signature on inbound messages](https://github.com/twilio-labs/twilio-mixologist/pull/280) | 2026-11-26 |
+| `twilio-mixologist` | [fix(auth): fail closed when a *_LOGIN variable is unset](https://github.com/twilio-labs/twilio-mixologist/pull/279) | 2026-11-25 |
 
-#### Agenta · 1 merged
+<h3><img src="https://github.com/Agenta-AI.png?size=60" width="28" align="top"/> Agenta &nbsp;<sub>1 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AAgenta-AI&type=pullrequests">view all</a></sub></h3>
 
-- `agenta` [fix(api): answer 422 for a folder create without a slug](https://github.com/Agenta-AI/agenta/pull/8845) · 2026-12-04
+| Repo | Pull request | Merged |
+|---|---|---|
+| `agenta` | [fix(api): answer 422 for a folder create without a slug](https://github.com/Agenta-AI/agenta/pull/8845) | 2026-12-04 |
 
-#### OneBusAway · 1 merged
+<h3><img src="https://github.com/OneBusAway.png?size=60" width="28" align="top"/> OneBusAway &nbsp;<sub>1 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AOneBusAway&type=pullrequests">view all</a></sub></h3>
 
-- `watchdog` [refactor(investigation): use the shared kind constants in includable maps and links](https://github.com/OneBusAway/watchdog/pull/441) · 2026-11-27
+| Repo | Pull request | Merged |
+|---|---|---|
+| `watchdog` | [refactor(investigation): use the shared kind constants in includable maps and links](https://github.com/OneBusAway/watchdog/pull/441) | 2026-11-27 |
 
-#### PennyLane · 1 merged
+<h3><img src="https://github.com/PennyLaneAI.png?size=60" width="28" align="top"/> PennyLane &nbsp;<sub>1 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3APennyLaneAI&type=pullrequests">view all</a></sub></h3>
 
-- `catalyst` [Fix the alignment and CPU time of the instrumentation console output](https://github.com/PennyLaneAI/catalyst/pull/3510) · 2026-11-24
+| Repo | Pull request | Merged |
+|---|---|---|
+| `catalyst` | [Fix the alignment and CPU time of the instrumentation console output](https://github.com/PennyLaneAI/catalyst/pull/3510) | 2026-11-24 |
 
-#### Fivetran · 1 merged
+<h3><img src="https://github.com/fivetran.png?size=60" width="28" align="top"/> Fivetran &nbsp;<sub>1 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Afivetran&type=pullrequests">view all</a></sub></h3>
 
-- `dbt_qualtrics` [Keep one row per Research Core contact in qualtrics__contact](https://github.com/fivetran/dbt_qualtrics/pull/40) · 2026-12-03
+| Repo | Pull request | Merged |
+|---|---|---|
+| `dbt_qualtrics` | [Keep one row per Research Core contact in qualtrics__contact](https://github.com/fivetran/dbt_qualtrics/pull/40) | 2026-12-03 |
 
-#### Kestra · 1 merged
+<h3><img src="https://github.com/kestra-io.png?size=60" width="28" align="top"/> Kestra &nbsp;<sub>1 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Akestra-io&type=pullrequests">view all</a></sub></h3>
 
-- `kestra` [test(tests): cover the product tour entry composables](https://github.com/kestra-io/kestra/pull/22837) · 2026-11-18
+| Repo | Pull request | Merged |
+|---|---|---|
+| `kestra` | [test(tests): cover the product tour entry composables](https://github.com/kestra-io/kestra/pull/22837) | 2026-11-18 |
 
-#### LanceDB · 1 merged
+<h3><img src="https://github.com/lancedb.png?size=60" width="28" align="top"/> LanceDB &nbsp;<sub>1 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Alancedb&type=pullrequests">view all</a></sub></h3>
 
-- `lancedb` [chore!: drop Python 3.10 support](https://github.com/lancedb/lancedb/pull/5172) · 2026-11-24
+| Repo | Pull request | Merged |
+|---|---|---|
+| `lancedb` | [chore!: drop Python 3.10 support](https://github.com/lancedb/lancedb/pull/5172) | 2026-11-24 |
 
-#### Ray · 1 merged
+<h3><img src="https://github.com/ray-project.png?size=60" width="28" align="top"/> Ray &nbsp;<sub>1 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Aray-project&type=pullrequests">view all</a></sub></h3>
 
-- `ray` [[Serve][Docs] Explain imperative vs declarative deploys and in-place updates from Python](https://github.com/ray-project/ray/pull/68243) · 2026-11-17
+| Repo | Pull request | Merged |
+|---|---|---|
+| `ray` | [[Serve][Docs] Explain imperative vs declarative deploys and in-place updates from Python](https://github.com/ray-project/ray/pull/68243) | 2026-11-17 |
 
-#### ZITADEL · 1 merged
+<h3><img src="https://github.com/zitadel.png?size=60" width="28" align="top"/> ZITADEL &nbsp;<sub>1 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Azitadel&type=pullrequests">view all</a></sub></h3>
 
-- `passwap` [fix(sha2): compare effective rounds in Hasher.Verify](https://github.com/zitadel/passwap/pull/118) · 2026-12-11
-
+| Repo | Pull request | Merged |
+|---|---|---|
+| `passwap` | [fix(sha2): compare effective rounds in Hasher.Verify](https://github.com/zitadel/passwap/pull/118) | 2026-12-11 |
 
 ---
 
