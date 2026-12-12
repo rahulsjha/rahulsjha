@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Rahul%20Jha&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=SDE%20III%20%40%20Atlassian%20%C2%B7%20AI%20Agents%20%C2%B7%20Backend%20%26%20Data&descAlignY=58&descSize=18"/>
+<h1>Hi, I'm Rahul Jha 👋</h1>
+
+<h3>SDE III @ Atlassian &nbsp;·&nbsp; AI Agents &nbsp;·&nbsp; Backend &amp; Data</h3>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2C9AB7&center=true&vCenter=true&width=640&lines=Building+AI+agents+and+MCP+integrations;Production+backend+services+%26+data+pipelines;Open-source+contributor:+ClickHouse,+Elastic,+Jenkins,+OWASP"/>
 
@@ -443,4 +445,3 @@ A multi-tenant platform to draft, review, approve and sign contracts, with AI an
 <img src="https://streak-stats.demolab.com?user=rahulsjha&theme=tokyonight&hide_border=true"/>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer"/>
