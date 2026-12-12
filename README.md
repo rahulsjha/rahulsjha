@@ -79,7 +79,7 @@ A multi-tenant platform to draft, review, approve and sign contracts, with AI an
 
 <img src="./assets/lawflow.svg" width="100%"/>
 
-| | |
+| Area | What I built |
 |:--|:--|
 | **Contracts** | Tiptap editor, template & clause library, version snapshots with diff, PDF viewer/generation, OCR, PII redaction |
 | **AI analysis** | Async (Celery) metadata, clause and obligation extraction, summaries with risk flags, similar-clause detection |
