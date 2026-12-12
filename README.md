@@ -1,10 +1,8 @@
 <div align="center">
 
-<h1>Hi, I'm Rahul Jha 👋</h1>
+<img src="./assets/header.svg" width="100%" alt="Rahul Jha"/>
 
-<h3>SDE III @ Atlassian &nbsp;·&nbsp; AI Agents &nbsp;·&nbsp; Backend &amp; Data</h3>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2C9AB7&center=true&vCenter=true&width=640&lines=Building+AI+agents+and+MCP+integrations;Production+backend+services+%26+data+pipelines;Open-source+contributor:+ClickHouse,+Elastic,+Jenkins,+OWASP"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2C9AB7&center=true&vCenter=true&width=700&lines=Building+AI+agents+and+MCP+integrations;Production+backend+services+%26+data+pipelines;Open-source+contributor:+ClickHouse,+Elastic,+Jenkins,+OWASP"/>
 
 <a href="https://www.linkedin.com/in/rahul-jha-b69688376/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+-user%3Arahulsjha&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-96-2ea44f?style=for-the-badge&logo=github&logoColor=white"/></a>
@@ -14,6 +12,8 @@
 </div>
 
 <br/>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 ## 👋 About me
 
@@ -31,7 +31,9 @@ I build **production backend services, data pipelines and AI agents**.
 - 🎓 B.Tech IT, **IIIT Allahabad**
 
 </td>
-<td width="40%" valign="top">
+<td width="40%" valign="top" align="center">
+
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%"/>
 
 **Career path**
 
@@ -50,6 +52,8 @@ now   + AI engineer (part-time)
 </tr>
 </table>
 
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
 ## 🛠️ Tech stack
 
 <div align="center">
@@ -65,6 +69,8 @@ now   + AI engineer (part-time)
 </div>
 
 <br/>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 ## 🚀 Featured project
 
@@ -124,6 +130,8 @@ A multi-tenant platform to draft, review, approve and sign contracts, with AI an
 </table>
 
 <br/>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 ## 🌍 Open source
 
@@ -439,9 +447,22 @@ A multi-tenant platform to draft, review, approve and sign contracts, with AI an
 
 <br/>
 
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
 ## 📊 GitHub activity
 
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=rahulsjha&theme=tokyonight&hide_border=true"/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=rahulsjha&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahulsjha&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165"/>
+
+<img src="https://streak-stats.demolab.com?user=rahulsjha&theme=tokyonight&hide_border=true" width="70%"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rahulsjha/rahulsjha/output/github-snake-dark.svg"/>
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/rahulsjha/rahulsjha/output/github-snake.svg"/>
+</picture>
+
 </div>
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
