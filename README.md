@@ -50,8 +50,7 @@ I build production backend services, data pipelines and AI agents. Most recently
 
 ### Merged PRs by organisation
 
-<details>
-<summary><b>ClickHouse</b> — 22 merged</summary>
+#### ClickHouse · 22 merged
 
 - `loom` [Ruby SDK: a token provider resent once on a 401, and ~/.loom/token](https://github.com/ClickHouse/loom/pull/1697) · 2026-11-30
 - `nerve` [Web chat: a message queued while the socket is down is never dropped from the queue](https://github.com/ClickHouse/nerve/pull/756) · 2026-11-27
@@ -76,10 +75,7 @@ I build production backend services, data pipelines and AI agents. Most recently
 - `loom` [DiffView has a test of what it shows](https://github.com/ClickHouse/loom/pull/700) · 2026-11-16
 - `loom` [A failed read of the document sources shows its request id and a Retry](https://github.com/ClickHouse/loom/pull/699) · 2026-11-16
 
-</details>
-
-<details>
-<summary><b>Jenkins</b> — 19 merged</summary>
+#### Jenkins · 19 merged
 
 - `docker-plugin` [Add read-only root filesystem option to Docker templates](https://github.com/jenkinsci/docker-plugin/pull/1385) · 2026-12-09
 - `analysis-model` [Enable mutation testing with PIT for the model classes](https://github.com/jenkinsci/analysis-model/pull/1628) · 2026-12-07
@@ -101,10 +97,7 @@ I build production backend services, data pipelines and AI agents. Most recently
 - `chucknorris-plugin` [Let administrators add their own facts](https://github.com/jenkinsci/chucknorris-plugin/pull/333) · 2026-11-25
 - `chucknorris-plugin` [Expose the fact and mood in the REST API](https://github.com/jenkinsci/chucknorris-plugin/pull/332) · 2026-11-24
 
-</details>
-
-<details>
-<summary><b>OWASP</b> — 18 merged</summary>
+#### OWASP · 18 merged
 
 - `Agentic-Evidence` [docs(research): map ACS v0.1.0 decisions to evidence records (#15)](https://github.com/OWASP/Agentic-Evidence/pull/28) · 2026-12-06
 - `legacy2mcp` [feat(security): per-role tool patterns for each adapter](https://github.com/OWASP/legacy2mcp/pull/192) · 2026-12-03
@@ -125,10 +118,7 @@ I build production backend services, data pipelines and AI agents. Most recently
 - `OWASP-Hunting` [feat(search): highlight matched text in search results](https://github.com/OWASP/OWASP-Hunting/pull/133) · 2026-11-26
 - `owasp-ctf-in-a-box` [fix(aws): take a final ElastiCache snapshot on destroy](https://github.com/OWASP/owasp-ctf-in-a-box/pull/830) · 2026-11-26
 
-</details>
-
-<details>
-<summary><b>Camunda</b> — 8 merged</summary>
+#### Camunda · 8 merged
 
 - `spm-cli` [test: name scratch dirs with a counter, not the wall clock](https://github.com/camunda/spm-cli/pull/206) · 2026-12-04
 - `camunda` [fix: provide a null task variable to task listener jobs](https://github.com/camunda/camunda/pull/70211) · 2026-12-01
@@ -139,10 +129,7 @@ I build production backend services, data pipelines and AI agents. Most recently
 - `api-test-generator` [feat(request-validation): oneOf none-match and ambiguous cases for nested body properties](https://github.com/camunda/api-test-generator/pull/830) · 2026-11-24
 - `camunda-docs` [fix(api): document 204 for the 8.8 delete resource endpoint](https://github.com/camunda/camunda-docs/pull/10768) · 2026-11-20
 
-</details>
-
-<details>
-<summary><b>Canonical</b> — 7 merged</summary>
+#### Canonical · 7 merged
 
 - `operator` [fix: make the consistency checker's type rules match Juju](https://github.com/canonical/operator/pull/2962) · 2026-12-08
 - `operator` [fix: keep the Pebble layer fields that ops doesn't model](https://github.com/canonical/operator/pull/2960) · 2026-12-07
@@ -152,107 +139,66 @@ I build production backend services, data pipelines and AI agents. Most recently
 - `operator` [test: compare the ops-tracing OTLP/JSON output with the official encoder](https://github.com/canonical/operator/pull/2963) · 2026-11-30
 - `lpcli` [Replay recorded Launchpad responses in raw_read_domains tests with httpmock](https://github.com/canonical/lpcli/pull/88) · 2026-11-26
 
-</details>
-
-<details>
-<summary><b>YugabyteDB</b> — 4 merged</summary>
+#### YugabyteDB · 4 merged
 
 - `yugabyte-db` [[#36703] Build: lint.py exits 1 when a linter runner raises](https://github.com/yugabyte/yugabyte-db/pull/38445) · 2026-12-10
 - `yugabyte-db` [[#36703] Build: lint.py compiles Perl-style (?&lt;name>) groups in a linter's regex](https://github.com/yugabyte/yugabyte-db/pull/38406) · 2026-12-02
 - `yugabyte-db` [[#38497] Build: lint: retry transient failures when downloading upstream files](https://github.com/yugabyte/yugabyte-db/pull/38598) · 2026-12-01
 - `yugabyte-db` [[#38397] YSQL: Ignore SIGINT in the notifications poller](https://github.com/yugabyte/yugabyte-db/pull/39020) · 2026-11-24
 
-</details>
-
-<details>
-<summary><b>StaysUp</b> — 3 merged</summary>
+#### StaysUp · 3 merged
 
 - `agentbus` [harness: add opencode, on an OpenRouter key](https://github.com/StaysUp/agentbus/pull/48) · 2026-11-22
 - `agentbus` [harness: suggest four more OpenRouter starter models](https://github.com/StaysUp/agentbus/pull/39) · 2026-11-21
 - `agentbus` [adapter/chatcompletions: read the OpenAI Chat Completions format](https://github.com/StaysUp/agentbus/pull/35) · 2026-11-21
 
-</details>
-
-<details>
-<summary><b>Elastic (Kibana)</b> — 3 merged</summary>
+#### Elastic (Kibana) · 3 merged
 
 - `kibana` [[Controls] Abort an options list's in-flight request when it unmounts](https://github.com/elastic/kibana/pull/307130) · 2026-11-26
 - `kibana` [[Fleet] Include the default Fleet Server host's SSL settings in agent policies](https://github.com/elastic/kibana/pull/307055) · 2026-11-26
 - `kibana` [[Fleet] Log package policies that fail to upgrade during package install](https://github.com/elastic/kibana/pull/307056) · 2026-11-24
 
-</details>
-
-<details>
-<summary><b>NATS</b> — 2 merged</summary>
+#### NATS · 2 merged
 
 - `nats.net` [tests: derive KV purge threshold from time since the delete](https://github.com/nats-io/nats.net/pull/1303) · 2026-11-25
 - `nats.net` [tests: hold the pull loop while the queued request's pin id changes](https://github.com/nats-io/nats.net/pull/1304) · 2026-11-25
 
-</details>
-
-<details>
-<summary><b>Twilio</b> — 2 merged</summary>
+#### Twilio · 2 merged
 
 - `twilio-mixologist` [fix(webhooks): check the Twilio signature on inbound messages](https://github.com/twilio-labs/twilio-mixologist/pull/280) · 2026-11-26
 - `twilio-mixologist` [fix(auth): fail closed when a *_LOGIN variable is unset](https://github.com/twilio-labs/twilio-mixologist/pull/279) · 2026-11-25
 
-</details>
-
-<details>
-<summary><b>Agenta</b> — 1 merged</summary>
+#### Agenta · 1 merged
 
 - `agenta` [fix(api): answer 422 for a folder create without a slug](https://github.com/Agenta-AI/agenta/pull/8845) · 2026-12-04
 
-</details>
-
-<details>
-<summary><b>OneBusAway</b> — 1 merged</summary>
+#### OneBusAway · 1 merged
 
 - `watchdog` [refactor(investigation): use the shared kind constants in includable maps and links](https://github.com/OneBusAway/watchdog/pull/441) · 2026-11-27
 
-</details>
-
-<details>
-<summary><b>PennyLane</b> — 1 merged</summary>
+#### PennyLane · 1 merged
 
 - `catalyst` [Fix the alignment and CPU time of the instrumentation console output](https://github.com/PennyLaneAI/catalyst/pull/3510) · 2026-11-24
 
-</details>
-
-<details>
-<summary><b>Fivetran</b> — 1 merged</summary>
+#### Fivetran · 1 merged
 
 - `dbt_qualtrics` [Keep one row per Research Core contact in qualtrics__contact](https://github.com/fivetran/dbt_qualtrics/pull/40) · 2026-12-03
 
-</details>
-
-<details>
-<summary><b>Kestra</b> — 1 merged</summary>
+#### Kestra · 1 merged
 
 - `kestra` [test(tests): cover the product tour entry composables](https://github.com/kestra-io/kestra/pull/22837) · 2026-11-18
 
-</details>
-
-<details>
-<summary><b>LanceDB</b> — 1 merged</summary>
+#### LanceDB · 1 merged
 
 - `lancedb` [chore!: drop Python 3.10 support](https://github.com/lancedb/lancedb/pull/5172) · 2026-11-24
 
-</details>
-
-<details>
-<summary><b>Ray</b> — 1 merged</summary>
+#### Ray · 1 merged
 
 - `ray` [[Serve][Docs] Explain imperative vs declarative deploys and in-place updates from Python](https://github.com/ray-project/ray/pull/68243) · 2026-11-17
 
-</details>
-
-<details>
-<summary><b>ZITADEL</b> — 1 merged</summary>
+#### ZITADEL · 1 merged
 
 - `passwap` [fix(sha2): compare effective rounds in Hasher.Verify](https://github.com/zitadel/passwap/pull/118) · 2026-12-11
-
-</details>
 
 
 ---
