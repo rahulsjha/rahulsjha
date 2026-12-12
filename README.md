@@ -13,9 +13,9 @@
 
 <br/>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="./assets/divider.svg" width="100%"/>
 
-## 👋 About me
+## About me
 
 <table>
 <tr>
@@ -23,28 +23,17 @@
 
 I build **production backend services, data pipelines and AI agents**.
 
-- 💼 Most recently **SDE III at Atlassian**: joined as an intern in 2018 and grew into the role
-- 🤖 On **Atlassian Rovo**: built the agent execution runtime, led the **Rovo MCP Server** and **Teamwork Graph** integrations
-- 💳 Earlier: billing and payments platform with usage-based pricing and event-driven payment services
-- ⚡ Part-time AI engineer with early teams: **Context.dev**, **Kipps.AI**, **Lokuma**
-- 📄 Co-author, *LLMs as Zero-Shot Conversational Recommenders*, **ACM CIKM 2023**
-- 🎓 B.Tech IT, **IIIT Allahabad**
+- Most recently **SDE III at Atlassian**: joined as an intern in 2018 and grew into the role
+- On **Atlassian Rovo**: built the agent execution runtime, led the **Rovo MCP Server** and **Teamwork Graph** integrations
+- Earlier: billing and payments platform with usage-based pricing and event-driven payment services
+- Part-time AI engineer with early teams: **Context.dev**, **Kipps.AI**, **Lokuma**
+- Co-author, *LLMs as Zero-Shot Conversational Recommenders*, **ACM CIKM 2023**
+- B.Tech IT, **IIIT Allahabad**
 
 </td>
 <td width="40%" valign="top" align="center">
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%"/>
-
-**Career path**
-
-```text
-2018  Intern · Atlassian
-2019  SDE 1  · Atlassian
-2020  Intern · Flipkart
-2021  SDE 2  · Atlassian
-2025  SDE III · Atlassian Rovo
-now   + AI engineer (part-time)
-```
+<img src="./assets/terminal.svg" width="100%"/>
 
 **Certified:** AWS Data Engineer · AWS Developer · GCP Professional Data Engineer · GCP Cloud Developer · Azure DP-203
 
@@ -52,9 +41,9 @@ now   + AI engineer (part-time)
 </tr>
 </table>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="./assets/divider.svg" width="100%"/>
 
-## 🛠️ Tech stack
+## Tech stack
 
 <div align="center">
 
@@ -70,15 +59,15 @@ now   + AI engineer (part-time)
 
 <br/>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="./assets/divider.svg" width="100%"/>
 
-## 🚀 Featured project
+## Featured project
 
 <table>
 <tr>
 <td>
 
-### ⚖️ LawFlow — AI Contract Lifecycle Management
+### LawFlow — AI Contract Lifecycle Management
 
 A multi-tenant platform to draft, review, approve and sign contracts, with AI analysis and semantic search.
 
@@ -88,14 +77,16 @@ A multi-tenant platform to draft, review, approve and sign contracts, with AI an
 <a href="https://github.com/rahulsjha/Contracts-Life-Cycle-Management-Frontend"><img src="https://img.shields.io/badge/Frontend-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://github.com/rahulsjha/Contracts-Life-Cycle-Management-Backend"><img src="https://img.shields.io/badge/Backend-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
+<img src="./assets/lawflow.svg" width="100%"/>
+
 | | |
 |:--|:--|
-| 📝 **Contracts** | Tiptap editor, template & clause library, version snapshots with diff, PDF viewer/generation, OCR, PII redaction |
-| 🧠 **AI analysis** | Async (Celery) metadata, clause and obligation extraction, summaries with risk flags, similar-clause detection |
-| 🔎 **Search** | Semantic search with pgvector + legal-domain embeddings, full-text search with filters |
-| ✅ **Workflows** | Role-based approval chains, contract state machine, e-signatures with audit trail |
-| 🔐 **Security** | Multi-tenant isolation, JWT + Google OAuth + OTP, five-role RBAC |
-| ☁️ **Ops** | Docker, CI/CD, Cloud Run + Netlify, OpenTelemetry traces, Prometheus metrics |
+| **Contracts** | Tiptap editor, template & clause library, version snapshots with diff, PDF viewer/generation, OCR, PII redaction |
+| **AI analysis** | Async (Celery) metadata, clause and obligation extraction, summaries with risk flags, similar-clause detection |
+| **Search** | Semantic search with pgvector + legal-domain embeddings, full-text search with filters |
+| **Workflows** | Role-based approval chains, contract state machine, e-signatures with audit trail |
+| **Security** | Multi-tenant isolation, JWT + Google OAuth + OTP, five-role RBAC |
+| **Ops** | Docker, CI/CD, Cloud Run + Netlify, OpenTelemetry traces, Prometheus metrics |
 
 <sub>**Stack:** Next.js 16 · React 19 · TypeScript · Django REST · PostgreSQL + pgvector · Redis · Celery · Gemini · VoyageAI · GCP</sub>
 
@@ -103,7 +94,7 @@ A multi-tenant platform to draft, review, approve and sign contracts, with AI an
 </tr>
 </table>
 
-### 🤖 AI products I build with early teams
+### AI products I build with early teams
 
 <table>
 <tr>
@@ -131,9 +122,9 @@ A multi-tenant platform to draft, review, approve and sign contracts, with AI an
 
 <br/>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="./assets/divider.svg" width="100%"/>
 
-## 🌍 Open source
+## Open source
 
 <p align="center"><b>96 merged pull requests across 18 organisations</b><br/><sub>Click a logo to see that organisation's PRs on GitHub</sub></p>
 
@@ -166,7 +157,7 @@ A multi-tenant platform to draft, review, approve and sign contracts, with AI an
 
 <br/>
 
-### 🏢 Merged PRs by organisation
+### Merged PRs by organisation
 
 <details open>
 <summary><img src="https://github.com/ClickHouse.png?size=40" width="20" align="center"/>&nbsp; <b>ClickHouse</b> &nbsp;·&nbsp; 22 merged</summary>
@@ -447,9 +438,9 @@ A multi-tenant platform to draft, review, approve and sign contracts, with AI an
 
 <br/>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="./assets/divider.svg" width="100%"/>
 
-## 📊 GitHub activity
+## GitHub activity
 
 <div align="center">
 
