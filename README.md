@@ -1,65 +1,169 @@
-# Hi, I'm Rahul Jha 👋
+<div align="center">
 
-**SDE III at Atlassian · AI / Agent Engineer · Backend & Data · Open-source contributor**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Rahul%20Jha&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=SDE%20III%20%40%20Atlassian%20%C2%B7%20AI%20Agents%20%C2%B7%20Backend%20%26%20Data&descAlignY=58&descSize=18"/>
 
-I build production backend services, data pipelines and AI agents. Most recently on **Atlassian Rovo**, I built the agent execution runtime and led the Rovo MCP Server and Teamwork Graph integrations. Alongside that I work as an AI engineer with early-stage teams.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2C9AB7&center=true&vCenter=true&width=640&lines=Building+AI+agents+and+MCP+integrations;Production+backend+services+%26+data+pipelines;Open-source+contributor:+ClickHouse,+Elastic,+Jenkins,+OWASP"/>
 
-[LinkedIn](https://www.linkedin.com/in/rahul-jha-b69688376/) · [Merged PRs](https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+-user%3Arahulsjha&type=pullrequests) · [Project demo](https://www.loom.com/share/a76f2962b644499bab5945018676c08a)
+<a href="https://www.linkedin.com/in/rahul-jha-b69688376/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+-user%3Arahulsjha&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-96-2ea44f?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.loom.com/share/a76f2962b644499bab5945018676c08a"><img src="https://img.shields.io/badge/Project_Demo-625DF5?style=for-the-badge&logo=loom&logoColor=white"/></a>
+<a href="https://x.com/rahulsjha"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
 
----
+</div>
 
-## 💼 What I work on
+<br/>
 
-- **Atlassian (2018 – present)**: intern → SDE 1 → SDE 2 → **SDE III on Atlassian Rovo**. Agent execution runtime with state snapshotting, MCP server and Teamwork Graph integrations (GitHub, Figma, Box), multi-LLM routing, LLM-as-a-judge evals, tenant RBAC and audit logs. Earlier: billing and payments platform (usage-based pricing, event-driven payment services with idempotency and a transactional outbox), Kafka data pipelines.
-- **AI engineering with early teams (part-time)**: [Kipps.AI](https://kipps.ai) voice and WhatsApp agents on LangGraph · [Context.dev](https://context.dev) LLM web extraction with Playwright · [Lokuma](https://lokuma.ai) MCP servers for coding agents.
-- **Research**: co-author, *Large Language Models as Zero-Shot Conversational Recommenders*, ACM CIKM 2023.
-- **Education**: B.Tech IT, IIIT Allahabad · AWS Data Engineer, GCP Professional Data Engineer, Azure DP-203 certified.
-
-## 🛠️ Stack
-
-**Languages:** Python · TypeScript/JavaScript · Go · Java · SQL  
-**Backend:** FastAPI · Node.js · Django · React / Next.js  
-**Data:** Kafka · Spark · PostgreSQL · Redis  
-**AI:** LLMs · RAG · MCP · LangGraph / LangChain · voice AI · PyTorch · evals  
-**Infra:** AWS · GCP · Azure · Docker · Kubernetes · Terraform · ArgoCD · GitHub Actions · OpenTelemetry · Datadog
-
----
-
-## 🌍 Open source — 96 merged PRs across 18 organisations
+## 👋 About me
 
 <table>
-<tr><td align="center" width="120"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AClickHouse&type=pullrequests"><img src="https://github.com/ClickHouse.png?size=80" width="48"/><br/><b>ClickHouse</b><br/>22 merged</a></td><td align="center" width="120"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Ajenkinsci&type=pullrequests"><img src="https://github.com/jenkinsci.png?size=80" width="48"/><br/><b>Jenkins</b><br/>19 merged</a></td><td align="center" width="120"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AOWASP&type=pullrequests"><img src="https://github.com/OWASP.png?size=80" width="48"/><br/><b>OWASP</b><br/>18 merged</a></td><td align="center" width="120"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Acamunda&type=pullrequests"><img src="https://github.com/camunda.png?size=80" width="48"/><br/><b>Camunda</b><br/>8 merged</a></td><td align="center" width="120"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Acanonical&type=pullrequests"><img src="https://github.com/canonical.png?size=80" width="48"/><br/><b>Canonical</b><br/>7 merged</a></td><td align="center" width="120"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Ayugabyte&type=pullrequests"><img src="https://github.com/yugabyte.png?size=80" width="48"/><br/><b>YugabyteDB</b><br/>4 merged</a></td></tr>
-<tr><td align="center" width="120"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AStaysUp&type=pullrequests"><img src="https://github.com/StaysUp.png?size=80" width="48"/><br/><b>StaysUp</b><br/>3 merged</a></td><td align="center" width="120"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Aelastic&type=pullrequests"><img src="https://github.com/elastic.png?size=80" width="48"/><br/><b>Elastic (Kibana)</b><br/>3 merged</a></td><td align="center" width="120"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Anats-io&type=pullrequests"><img src="https://github.com/nats-io.png?size=80" width="48"/><br/><b>NATS</b><br/>2 merged</a></td><td align="center" width="120"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Atwilio-labs&type=pullrequests"><img src="https://github.com/twilio-labs.png?size=80" width="48"/><br/><b>Twilio</b><br/>2 merged</a></td><td align="center" width="120"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AAgenta-AI&type=pullrequests"><img src="https://github.com/Agenta-AI.png?size=80" width="48"/><br/><b>Agenta</b><br/>1 merged</a></td><td align="center" width="120"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AOneBusAway&type=pullrequests"><img src="https://github.com/OneBusAway.png?size=80" width="48"/><br/><b>OneBusAway</b><br/>1 merged</a></td></tr>
-<tr><td align="center" width="120"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3APennyLaneAI&type=pullrequests"><img src="https://github.com/PennyLaneAI.png?size=80" width="48"/><br/><b>PennyLane</b><br/>1 merged</a></td><td align="center" width="120"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Afivetran&type=pullrequests"><img src="https://github.com/fivetran.png?size=80" width="48"/><br/><b>Fivetran</b><br/>1 merged</a></td><td align="center" width="120"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Akestra-io&type=pullrequests"><img src="https://github.com/kestra-io.png?size=80" width="48"/><br/><b>Kestra</b><br/>1 merged</a></td><td align="center" width="120"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Alancedb&type=pullrequests"><img src="https://github.com/lancedb.png?size=80" width="48"/><br/><b>LanceDB</b><br/>1 merged</a></td><td align="center" width="120"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Aray-project&type=pullrequests"><img src="https://github.com/ray-project.png?size=80" width="48"/><br/><b>Ray</b><br/>1 merged</a></td><td align="center" width="120"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Azitadel&type=pullrequests"><img src="https://github.com/zitadel.png?size=80" width="48"/><br/><b>ZITADEL</b><br/>1 merged</a></td></tr>
+<tr>
+<td width="60%" valign="top">
+
+I build **production backend services, data pipelines and AI agents**.
+
+- 💼 Most recently **SDE III at Atlassian**: joined as an intern in 2018 and grew into the role
+- 🤖 On **Atlassian Rovo**: built the agent execution runtime, led the **Rovo MCP Server** and **Teamwork Graph** integrations
+- 💳 Earlier: billing and payments platform with usage-based pricing and event-driven payment services
+- ⚡ Part-time AI engineer with early teams: **Context.dev**, **Kipps.AI**, **Lokuma**
+- 📄 Co-author, *LLMs as Zero-Shot Conversational Recommenders*, **ACM CIKM 2023**
+- 🎓 B.Tech IT, **IIIT Allahabad**
+
+</td>
+<td width="40%" valign="top">
+
+**Career path**
+
+```text
+2018  Intern · Atlassian
+2019  SDE 1  · Atlassian
+2020  Intern · Flipkart
+2021  SDE 2  · Atlassian
+2025  SDE III · Atlassian Rovo
+now   + AI engineer (part-time)
+```
+
+**Certified:** AWS Data Engineer · AWS Developer · GCP Professional Data Engineer · GCP Cloud Developer · Azure DP-203
+
+</td>
+</tr>
 </table>
 
-| Organisation | Repos | Merged |
-|---|---|---|
-| **ClickHouse** | loom, nerve, spark-clickhouse-connector | [22 merged](https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AClickHouse&type=pullrequests) |
-| **Jenkins** | analysis-model, batch-control-plugin, chucknorris-plugin, credentials-plugin, docker-plugin, emotional-jenkins-plugin, implied-labels-plugin, label-linked-jobs-plugin, opentelemetry-agent-metrics-plugin, pipeline-graph-view-plugin | [19 merged](https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Ajenkinsci&type=pullrequests) |
-| **OWASP** | Agentic-Evidence, OWASP-Hunting, legacy2mcp, owasp-ctf-in-a-box, www-community, www-project-threatatlas | [18 merged](https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AOWASP&type=pullrequests) |
-| **Camunda** | api-test-generator, camunda, camunda-docs, connectors, spm-cli | [8 merged](https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Acamunda&type=pullrequests) |
-| **Canonical** | lpcli, operator | [7 merged](https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Acanonical&type=pullrequests) |
-| **YugabyteDB** | yugabyte-db | [4 merged](https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Ayugabyte&type=pullrequests) |
-| **StaysUp** | agentbus | [3 merged](https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AStaysUp&type=pullrequests) |
-| **Elastic (Kibana)** | kibana | [3 merged](https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Aelastic&type=pullrequests) |
-| **NATS** | nats.net | [2 merged](https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Anats-io&type=pullrequests) |
-| **Twilio** | twilio-mixologist | [2 merged](https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Atwilio-labs&type=pullrequests) |
-| **Agenta** | agenta | [1 merged](https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AAgenta-AI&type=pullrequests) |
-| **OneBusAway** | watchdog | [1 merged](https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AOneBusAway&type=pullrequests) |
-| **PennyLane** | catalyst | [1 merged](https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3APennyLaneAI&type=pullrequests) |
-| **Fivetran** | dbt_qualtrics | [1 merged](https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Afivetran&type=pullrequests) |
-| **Kestra** | kestra | [1 merged](https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Akestra-io&type=pullrequests) |
-| **LanceDB** | lancedb | [1 merged](https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Alancedb&type=pullrequests) |
-| **Ray** | ray | [1 merged](https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Aray-project&type=pullrequests) |
-| **ZITADEL** | passwap | [1 merged](https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Azitadel&type=pullrequests) |
+## 🛠️ Tech stack
 
-## 🏢 Merged PRs by organisation
+<div align="center">
 
-<h3><img src="https://github.com/ClickHouse.png?size=60" width="28" align="top"/> ClickHouse &nbsp;<sub>22 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AClickHouse&type=pullrequests">view all</a></sub></h3>
+**Languages & frameworks**<br/>
+<img src="https://skillicons.dev/icons?i=python,ts,js,go,java,fastapi,nodejs,django,react,nextjs,tailwind&perline=11"/>
+
+**Data, cloud & infra**<br/>
+<img src="https://skillicons.dev/icons?i=kafka,postgres,redis,aws,gcp,azure,docker,kubernetes,terraform,githubactions&perline=10"/>
+
+**AI:** LLMs · RAG · MCP · LangGraph · LangChain · Voice AI · PyTorch · LLM evals &nbsp;|&nbsp; **Observability:** OpenTelemetry · Datadog · Prometheus
+
+</div>
+
+<br/>
+
+## 🚀 Featured project
+
+<table>
+<tr>
+<td>
+
+### ⚖️ LawFlow — AI Contract Lifecycle Management
+
+A multi-tenant platform to draft, review, approve and sign contracts, with AI analysis and semantic search.
+
+<a href="https://www.loom.com/share/a76f2962b644499bab5945018676c08a"><img src="https://img.shields.io/badge/Watch_Demo-625DF5?style=for-the-badge&logo=loom&logoColor=white"/></a>
+<a href="https://verdant-douhua-1148be.netlify.app"><img src="https://img.shields.io/badge/Live_App-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/></a>
+<a href="https://lawflow-267708864896.asia-south1.run.app/api/docs/"><img src="https://img.shields.io/badge/API_Docs-85EA2D?style=for-the-badge&logo=swagger&logoColor=black"/></a>
+<a href="https://github.com/rahulsjha/Contracts-Life-Cycle-Management-Frontend"><img src="https://img.shields.io/badge/Frontend-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/rahulsjha/Contracts-Life-Cycle-Management-Backend"><img src="https://img.shields.io/badge/Backend-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+| | |
+|:--|:--|
+| 📝 **Contracts** | Tiptap editor, template & clause library, version snapshots with diff, PDF viewer/generation, OCR, PII redaction |
+| 🧠 **AI analysis** | Async (Celery) metadata, clause and obligation extraction, summaries with risk flags, similar-clause detection |
+| 🔎 **Search** | Semantic search with pgvector + legal-domain embeddings, full-text search with filters |
+| ✅ **Workflows** | Role-based approval chains, contract state machine, e-signatures with audit trail |
+| 🔐 **Security** | Multi-tenant isolation, JWT + Google OAuth + OTP, five-role RBAC |
+| ☁️ **Ops** | Docker, CI/CD, Cloud Run + Netlify, OpenTelemetry traces, Prometheus metrics |
+
+<sub>**Stack:** Next.js 16 · React 19 · TypeScript · Django REST · PostgreSQL + pgvector · Redis · Celery · Gemini · VoyageAI · GCP</sub>
+
+</td>
+</tr>
+</table>
+
+### 🤖 AI products I build with early teams
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**[Context.dev](https://context.dev)**<br/>
+<sub>LLM web-to-structured-data extraction with Playwright, Redis task queues, rate limiting, proxy rotation</sub><br/><br/>
+<a href="https://drive.google.com/file/d/1YjxyhGkFc4yosOqddhHbuU7Ijy6Jjr43/view?usp=drive_link">▶ Watch demo</a>
+
+</td>
+<td width="33%" valign="top">
+
+**[Kipps.AI](https://kipps.ai)**<br/>
+<sub>RAG voice and WhatsApp agents on LangGraph; lead portal on Next.js + Node.js with HubSpot / Salesforce sync</sub>
+
+</td>
+<td width="33%" valign="top">
+
+**[Lokuma](https://lokuma.ai/design-agent)**<br/>
+<sub>MCP servers that expose design tools to coding agents through strictly validated JSON-schema APIs</sub>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 🌍 Open source
+
+<p align="center"><b>96 merged pull requests across 18 organisations</b><br/><sub>Click a logo to see that organisation's PRs on GitHub</sub></p>
+
+<table align="center">
+<tr>
+<td align="center" width="16%"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AClickHouse&type=pullrequests"><img src="https://github.com/ClickHouse.png?size=100" width="52" height="52"/><br/><sub><b>ClickHouse</b></sub><br/><sub>22 merged</sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Ajenkinsci&type=pullrequests"><img src="https://github.com/jenkinsci.png?size=100" width="52" height="52"/><br/><sub><b>Jenkins</b></sub><br/><sub>19 merged</sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AOWASP&type=pullrequests"><img src="https://github.com/OWASP.png?size=100" width="52" height="52"/><br/><sub><b>OWASP</b></sub><br/><sub>18 merged</sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Acamunda&type=pullrequests"><img src="https://github.com/camunda.png?size=100" width="52" height="52"/><br/><sub><b>Camunda</b></sub><br/><sub>8 merged</sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Acanonical&type=pullrequests"><img src="https://github.com/canonical.png?size=100" width="52" height="52"/><br/><sub><b>Canonical</b></sub><br/><sub>7 merged</sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Ayugabyte&type=pullrequests"><img src="https://github.com/yugabyte.png?size=100" width="52" height="52"/><br/><sub><b>YugabyteDB</b></sub><br/><sub>4 merged</sub></a></td>
+</tr>
+<tr>
+<td align="center" width="16%"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AStaysUp&type=pullrequests"><img src="https://github.com/StaysUp.png?size=100" width="52" height="52"/><br/><sub><b>StaysUp</b></sub><br/><sub>3 merged</sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Aelastic&type=pullrequests"><img src="https://github.com/elastic.png?size=100" width="52" height="52"/><br/><sub><b>Elastic</b></sub><br/><sub>3 merged</sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Anats-io&type=pullrequests"><img src="https://github.com/nats-io.png?size=100" width="52" height="52"/><br/><sub><b>NATS</b></sub><br/><sub>2 merged</sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Atwilio-labs&type=pullrequests"><img src="https://github.com/twilio-labs.png?size=100" width="52" height="52"/><br/><sub><b>Twilio</b></sub><br/><sub>2 merged</sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AAgenta-AI&type=pullrequests"><img src="https://github.com/Agenta-AI.png?size=100" width="52" height="52"/><br/><sub><b>Agenta</b></sub><br/><sub>1 merged</sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AOneBusAway&type=pullrequests"><img src="https://github.com/OneBusAway.png?size=100" width="52" height="52"/><br/><sub><b>OneBusAway</b></sub><br/><sub>1 merged</sub></a></td>
+</tr>
+<tr>
+<td align="center" width="16%"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3APennyLaneAI&type=pullrequests"><img src="https://github.com/PennyLaneAI.png?size=100" width="52" height="52"/><br/><sub><b>PennyLane</b></sub><br/><sub>1 merged</sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Afivetran&type=pullrequests"><img src="https://github.com/fivetran.png?size=100" width="52" height="52"/><br/><sub><b>Fivetran</b></sub><br/><sub>1 merged</sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Akestra-io&type=pullrequests"><img src="https://github.com/kestra-io.png?size=100" width="52" height="52"/><br/><sub><b>Kestra</b></sub><br/><sub>1 merged</sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Alancedb&type=pullrequests"><img src="https://github.com/lancedb.png?size=100" width="52" height="52"/><br/><sub><b>LanceDB</b></sub><br/><sub>1 merged</sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Aray-project&type=pullrequests"><img src="https://github.com/ray-project.png?size=100" width="52" height="52"/><br/><sub><b>Ray</b></sub><br/><sub>1 merged</sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Azitadel&type=pullrequests"><img src="https://github.com/zitadel.png?size=100" width="52" height="52"/><br/><sub><b>ZITADEL</b></sub><br/><sub>1 merged</sub></a></td>
+</tr>
+</table>
+
+<br/>
+
+### 🏢 Merged PRs by organisation
+
+<details open>
+<summary><img src="https://github.com/ClickHouse.png?size=40" width="20" align="center"/>&nbsp; <b>ClickHouse</b> &nbsp;·&nbsp; 22 merged</summary>
+<br/>
 
 | Repo | Pull request | Merged |
-|---|---|---|
+|:--|:--|:--:|
 | `loom` | [Ruby SDK: a token provider resent once on a 401, and ~/.loom/token](https://github.com/ClickHouse/loom/pull/1697) | 2026-11-30 |
 | `nerve` | [Web chat: a message queued while the socket is down is never dropped from the queue](https://github.com/ClickHouse/nerve/pull/756) | 2026-11-27 |
 | `loom` | [Ruby SDK: opt-in logging with the same lines and redaction as the TS and Python SDKs](https://github.com/ClickHouse/loom/pull/1624) | 2026-11-27 |
@@ -83,10 +187,15 @@ I build production backend services, data pipelines and AI agents. Most recently
 | `loom` | [DiffView has a test of what it shows](https://github.com/ClickHouse/loom/pull/700) | 2026-11-16 |
 | `loom` | [A failed read of the document sources shows its request id and a Retry](https://github.com/ClickHouse/loom/pull/699) | 2026-11-16 |
 
-<h3><img src="https://github.com/jenkinsci.png?size=60" width="28" align="top"/> Jenkins &nbsp;<sub>19 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Ajenkinsci&type=pullrequests">view all</a></sub></h3>
+<sub><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AClickHouse&type=pullrequests">View all ClickHouse PRs on GitHub →</a></sub>
+</details>
+
+<details open>
+<summary><img src="https://github.com/jenkinsci.png?size=40" width="20" align="center"/>&nbsp; <b>Jenkins</b> &nbsp;·&nbsp; 19 merged</summary>
+<br/>
 
 | Repo | Pull request | Merged |
-|---|---|---|
+|:--|:--|:--:|
 | `docker-plugin` | [Add read-only root filesystem option to Docker templates](https://github.com/jenkinsci/docker-plugin/pull/1385) | 2026-12-09 |
 | `analysis-model` | [Enable mutation testing with PIT for the model classes](https://github.com/jenkinsci/analysis-model/pull/1628) | 2026-12-07 |
 | `pipeline-graph-view-plugin` | [Show only the tail of the build log in the console card for runs without stages](https://github.com/jenkinsci/pipeline-graph-view-plugin/pull/1599) | 2026-12-06 |
@@ -107,10 +216,15 @@ I build production backend services, data pipelines and AI agents. Most recently
 | `chucknorris-plugin` | [Let administrators add their own facts](https://github.com/jenkinsci/chucknorris-plugin/pull/333) | 2026-11-25 |
 | `chucknorris-plugin` | [Expose the fact and mood in the REST API](https://github.com/jenkinsci/chucknorris-plugin/pull/332) | 2026-11-24 |
 
-<h3><img src="https://github.com/OWASP.png?size=60" width="28" align="top"/> OWASP &nbsp;<sub>18 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AOWASP&type=pullrequests">view all</a></sub></h3>
+<sub><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Ajenkinsci&type=pullrequests">View all Jenkins PRs on GitHub →</a></sub>
+</details>
+
+<details open>
+<summary><img src="https://github.com/OWASP.png?size=40" width="20" align="center"/>&nbsp; <b>OWASP</b> &nbsp;·&nbsp; 18 merged</summary>
+<br/>
 
 | Repo | Pull request | Merged |
-|---|---|---|
+|:--|:--|:--:|
 | `Agentic-Evidence` | [docs(research): map ACS v0.1.0 decisions to evidence records (#15)](https://github.com/OWASP/Agentic-Evidence/pull/28) | 2026-12-06 |
 | `legacy2mcp` | [feat(security): per-role tool patterns for each adapter](https://github.com/OWASP/legacy2mcp/pull/192) | 2026-12-03 |
 | `owasp-ctf-in-a-box` | [fix(web): say the reference fixes are public, explain Play solo, warn on a hint threshold no board meets](https://github.com/OWASP/owasp-ctf-in-a-box/pull/841) | 2026-12-02 |
@@ -130,10 +244,15 @@ I build production backend services, data pipelines and AI agents. Most recently
 | `OWASP-Hunting` | [feat(search): highlight matched text in search results](https://github.com/OWASP/OWASP-Hunting/pull/133) | 2026-11-26 |
 | `owasp-ctf-in-a-box` | [fix(aws): take a final ElastiCache snapshot on destroy](https://github.com/OWASP/owasp-ctf-in-a-box/pull/830) | 2026-11-26 |
 
-<h3><img src="https://github.com/camunda.png?size=60" width="28" align="top"/> Camunda &nbsp;<sub>8 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Acamunda&type=pullrequests">view all</a></sub></h3>
+<sub><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AOWASP&type=pullrequests">View all OWASP PRs on GitHub →</a></sub>
+</details>
+
+<details open>
+<summary><img src="https://github.com/camunda.png?size=40" width="20" align="center"/>&nbsp; <b>Camunda</b> &nbsp;·&nbsp; 8 merged</summary>
+<br/>
 
 | Repo | Pull request | Merged |
-|---|---|---|
+|:--|:--|:--:|
 | `spm-cli` | [test: name scratch dirs with a counter, not the wall clock](https://github.com/camunda/spm-cli/pull/206) | 2026-12-04 |
 | `camunda` | [fix: provide a null task variable to task listener jobs](https://github.com/camunda/camunda/pull/70211) | 2026-12-01 |
 | `camunda` | [test: wait for the element instances before deleting a process instance's history](https://github.com/camunda/camunda/pull/70687) | 2026-11-30 |
@@ -143,10 +262,15 @@ I build production backend services, data pipelines and AI agents. Most recently
 | `api-test-generator` | [feat(request-validation): oneOf none-match and ambiguous cases for nested body properties](https://github.com/camunda/api-test-generator/pull/830) | 2026-11-24 |
 | `camunda-docs` | [fix(api): document 204 for the 8.8 delete resource endpoint](https://github.com/camunda/camunda-docs/pull/10768) | 2026-11-20 |
 
-<h3><img src="https://github.com/canonical.png?size=60" width="28" align="top"/> Canonical &nbsp;<sub>7 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Acanonical&type=pullrequests">view all</a></sub></h3>
+<sub><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Acamunda&type=pullrequests">View all Camunda PRs on GitHub →</a></sub>
+</details>
+
+<details open>
+<summary><img src="https://github.com/canonical.png?size=40" width="20" align="center"/>&nbsp; <b>Canonical</b> &nbsp;·&nbsp; 7 merged</summary>
+<br/>
 
 | Repo | Pull request | Merged |
-|---|---|---|
+|:--|:--|:--:|
 | `operator` | [fix: make the consistency checker's type rules match Juju](https://github.com/canonical/operator/pull/2962) | 2026-12-08 |
 | `operator` | [fix: keep the Pebble layer fields that ops doesn't model](https://github.com/canonical/operator/pull/2960) | 2026-12-07 |
 | `operator` | [fix!: leave departed units out of `relation.units` in `ops.testing`](https://github.com/canonical/operator/pull/2961) | 2026-12-07 |
@@ -155,126 +279,168 @@ I build production backend services, data pipelines and AI agents. Most recently
 | `operator` | [test: compare the ops-tracing OTLP/JSON output with the official encoder](https://github.com/canonical/operator/pull/2963) | 2026-11-30 |
 | `lpcli` | [Replay recorded Launchpad responses in raw_read_domains tests with httpmock](https://github.com/canonical/lpcli/pull/88) | 2026-11-26 |
 
-<h3><img src="https://github.com/yugabyte.png?size=60" width="28" align="top"/> YugabyteDB &nbsp;<sub>4 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Ayugabyte&type=pullrequests">view all</a></sub></h3>
+<sub><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Acanonical&type=pullrequests">View all Canonical PRs on GitHub →</a></sub>
+</details>
+
+<details>
+<summary><img src="https://github.com/yugabyte.png?size=40" width="20" align="center"/>&nbsp; <b>YugabyteDB</b> &nbsp;·&nbsp; 4 merged</summary>
+<br/>
 
 | Repo | Pull request | Merged |
-|---|---|---|
+|:--|:--|:--:|
 | `yugabyte-db` | [[#36703] Build: lint.py exits 1 when a linter runner raises](https://github.com/yugabyte/yugabyte-db/pull/38445) | 2026-12-10 |
 | `yugabyte-db` | [[#36703] Build: lint.py compiles Perl-style (?&lt;name>) groups in a linter's regex](https://github.com/yugabyte/yugabyte-db/pull/38406) | 2026-12-02 |
 | `yugabyte-db` | [[#38497] Build: lint: retry transient failures when downloading upstream files](https://github.com/yugabyte/yugabyte-db/pull/38598) | 2026-12-01 |
 | `yugabyte-db` | [[#38397] YSQL: Ignore SIGINT in the notifications poller](https://github.com/yugabyte/yugabyte-db/pull/39020) | 2026-11-24 |
 
-<h3><img src="https://github.com/StaysUp.png?size=60" width="28" align="top"/> StaysUp &nbsp;<sub>3 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AStaysUp&type=pullrequests">view all</a></sub></h3>
+<sub><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Ayugabyte&type=pullrequests">View all YugabyteDB PRs on GitHub →</a></sub>
+</details>
+
+<details>
+<summary><img src="https://github.com/StaysUp.png?size=40" width="20" align="center"/>&nbsp; <b>StaysUp</b> &nbsp;·&nbsp; 3 merged</summary>
+<br/>
 
 | Repo | Pull request | Merged |
-|---|---|---|
+|:--|:--|:--:|
 | `agentbus` | [harness: add opencode, on an OpenRouter key](https://github.com/StaysUp/agentbus/pull/48) | 2026-11-22 |
 | `agentbus` | [harness: suggest four more OpenRouter starter models](https://github.com/StaysUp/agentbus/pull/39) | 2026-11-21 |
 | `agentbus` | [adapter/chatcompletions: read the OpenAI Chat Completions format](https://github.com/StaysUp/agentbus/pull/35) | 2026-11-21 |
 
-<h3><img src="https://github.com/elastic.png?size=60" width="28" align="top"/> Elastic (Kibana) &nbsp;<sub>3 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Aelastic&type=pullrequests">view all</a></sub></h3>
+<sub><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AStaysUp&type=pullrequests">View all StaysUp PRs on GitHub →</a></sub>
+</details>
+
+<details>
+<summary><img src="https://github.com/elastic.png?size=40" width="20" align="center"/>&nbsp; <b>Elastic</b> &nbsp;·&nbsp; 3 merged</summary>
+<br/>
 
 | Repo | Pull request | Merged |
-|---|---|---|
+|:--|:--|:--:|
 | `kibana` | [[Controls] Abort an options list's in-flight request when it unmounts](https://github.com/elastic/kibana/pull/307130) | 2026-11-26 |
 | `kibana` | [[Fleet] Include the default Fleet Server host's SSL settings in agent policies](https://github.com/elastic/kibana/pull/307055) | 2026-11-26 |
 | `kibana` | [[Fleet] Log package policies that fail to upgrade during package install](https://github.com/elastic/kibana/pull/307056) | 2026-11-24 |
 
-<h3><img src="https://github.com/nats-io.png?size=60" width="28" align="top"/> NATS &nbsp;<sub>2 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Anats-io&type=pullrequests">view all</a></sub></h3>
+<sub><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Aelastic&type=pullrequests">View all Elastic PRs on GitHub →</a></sub>
+</details>
+
+<details>
+<summary><img src="https://github.com/nats-io.png?size=40" width="20" align="center"/>&nbsp; <b>NATS</b> &nbsp;·&nbsp; 2 merged</summary>
+<br/>
 
 | Repo | Pull request | Merged |
-|---|---|---|
+|:--|:--|:--:|
 | `nats.net` | [tests: derive KV purge threshold from time since the delete](https://github.com/nats-io/nats.net/pull/1303) | 2026-11-25 |
 | `nats.net` | [tests: hold the pull loop while the queued request's pin id changes](https://github.com/nats-io/nats.net/pull/1304) | 2026-11-25 |
 
-<h3><img src="https://github.com/twilio-labs.png?size=60" width="28" align="top"/> Twilio &nbsp;<sub>2 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Atwilio-labs&type=pullrequests">view all</a></sub></h3>
+<sub><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Anats-io&type=pullrequests">View all NATS PRs on GitHub →</a></sub>
+</details>
+
+<details>
+<summary><img src="https://github.com/twilio-labs.png?size=40" width="20" align="center"/>&nbsp; <b>Twilio</b> &nbsp;·&nbsp; 2 merged</summary>
+<br/>
 
 | Repo | Pull request | Merged |
-|---|---|---|
+|:--|:--|:--:|
 | `twilio-mixologist` | [fix(webhooks): check the Twilio signature on inbound messages](https://github.com/twilio-labs/twilio-mixologist/pull/280) | 2026-11-26 |
 | `twilio-mixologist` | [fix(auth): fail closed when a *_LOGIN variable is unset](https://github.com/twilio-labs/twilio-mixologist/pull/279) | 2026-11-25 |
 
-<h3><img src="https://github.com/Agenta-AI.png?size=60" width="28" align="top"/> Agenta &nbsp;<sub>1 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AAgenta-AI&type=pullrequests">view all</a></sub></h3>
+<sub><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Atwilio-labs&type=pullrequests">View all Twilio PRs on GitHub →</a></sub>
+</details>
+
+<details>
+<summary><img src="https://github.com/Agenta-AI.png?size=40" width="20" align="center"/>&nbsp; <b>Agenta</b> &nbsp;·&nbsp; 1 merged</summary>
+<br/>
 
 | Repo | Pull request | Merged |
-|---|---|---|
+|:--|:--|:--:|
 | `agenta` | [fix(api): answer 422 for a folder create without a slug](https://github.com/Agenta-AI/agenta/pull/8845) | 2026-12-04 |
 
-<h3><img src="https://github.com/OneBusAway.png?size=60" width="28" align="top"/> OneBusAway &nbsp;<sub>1 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AOneBusAway&type=pullrequests">view all</a></sub></h3>
+<sub><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AAgenta-AI&type=pullrequests">View all Agenta PRs on GitHub →</a></sub>
+</details>
+
+<details>
+<summary><img src="https://github.com/OneBusAway.png?size=40" width="20" align="center"/>&nbsp; <b>OneBusAway</b> &nbsp;·&nbsp; 1 merged</summary>
+<br/>
 
 | Repo | Pull request | Merged |
-|---|---|---|
+|:--|:--|:--:|
 | `watchdog` | [refactor(investigation): use the shared kind constants in includable maps and links](https://github.com/OneBusAway/watchdog/pull/441) | 2026-11-27 |
 
-<h3><img src="https://github.com/PennyLaneAI.png?size=60" width="28" align="top"/> PennyLane &nbsp;<sub>1 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3APennyLaneAI&type=pullrequests">view all</a></sub></h3>
+<sub><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3AOneBusAway&type=pullrequests">View all OneBusAway PRs on GitHub →</a></sub>
+</details>
+
+<details>
+<summary><img src="https://github.com/PennyLaneAI.png?size=40" width="20" align="center"/>&nbsp; <b>PennyLane</b> &nbsp;·&nbsp; 1 merged</summary>
+<br/>
 
 | Repo | Pull request | Merged |
-|---|---|---|
+|:--|:--|:--:|
 | `catalyst` | [Fix the alignment and CPU time of the instrumentation console output](https://github.com/PennyLaneAI/catalyst/pull/3510) | 2026-11-24 |
 
-<h3><img src="https://github.com/fivetran.png?size=60" width="28" align="top"/> Fivetran &nbsp;<sub>1 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Afivetran&type=pullrequests">view all</a></sub></h3>
+<sub><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3APennyLaneAI&type=pullrequests">View all PennyLane PRs on GitHub →</a></sub>
+</details>
+
+<details>
+<summary><img src="https://github.com/fivetran.png?size=40" width="20" align="center"/>&nbsp; <b>Fivetran</b> &nbsp;·&nbsp; 1 merged</summary>
+<br/>
 
 | Repo | Pull request | Merged |
-|---|---|---|
+|:--|:--|:--:|
 | `dbt_qualtrics` | [Keep one row per Research Core contact in qualtrics__contact](https://github.com/fivetran/dbt_qualtrics/pull/40) | 2026-12-03 |
 
-<h3><img src="https://github.com/kestra-io.png?size=60" width="28" align="top"/> Kestra &nbsp;<sub>1 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Akestra-io&type=pullrequests">view all</a></sub></h3>
+<sub><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Afivetran&type=pullrequests">View all Fivetran PRs on GitHub →</a></sub>
+</details>
+
+<details>
+<summary><img src="https://github.com/kestra-io.png?size=40" width="20" align="center"/>&nbsp; <b>Kestra</b> &nbsp;·&nbsp; 1 merged</summary>
+<br/>
 
 | Repo | Pull request | Merged |
-|---|---|---|
+|:--|:--|:--:|
 | `kestra` | [test(tests): cover the product tour entry composables](https://github.com/kestra-io/kestra/pull/22837) | 2026-11-18 |
 
-<h3><img src="https://github.com/lancedb.png?size=60" width="28" align="top"/> LanceDB &nbsp;<sub>1 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Alancedb&type=pullrequests">view all</a></sub></h3>
+<sub><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Akestra-io&type=pullrequests">View all Kestra PRs on GitHub →</a></sub>
+</details>
+
+<details>
+<summary><img src="https://github.com/lancedb.png?size=40" width="20" align="center"/>&nbsp; <b>LanceDB</b> &nbsp;·&nbsp; 1 merged</summary>
+<br/>
 
 | Repo | Pull request | Merged |
-|---|---|---|
+|:--|:--|:--:|
 | `lancedb` | [chore!: drop Python 3.10 support](https://github.com/lancedb/lancedb/pull/5172) | 2026-11-24 |
 
-<h3><img src="https://github.com/ray-project.png?size=60" width="28" align="top"/> Ray &nbsp;<sub>1 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Aray-project&type=pullrequests">view all</a></sub></h3>
+<sub><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Alancedb&type=pullrequests">View all LanceDB PRs on GitHub →</a></sub>
+</details>
+
+<details>
+<summary><img src="https://github.com/ray-project.png?size=40" width="20" align="center"/>&nbsp; <b>Ray</b> &nbsp;·&nbsp; 1 merged</summary>
+<br/>
 
 | Repo | Pull request | Merged |
-|---|---|---|
+|:--|:--|:--:|
 | `ray` | [[Serve][Docs] Explain imperative vs declarative deploys and in-place updates from Python](https://github.com/ray-project/ray/pull/68243) | 2026-11-17 |
 
-<h3><img src="https://github.com/zitadel.png?size=60" width="28" align="top"/> ZITADEL &nbsp;<sub>1 merged · <a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Azitadel&type=pullrequests">view all</a></sub></h3>
+<sub><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Aray-project&type=pullrequests">View all Ray PRs on GitHub →</a></sub>
+</details>
+
+<details>
+<summary><img src="https://github.com/zitadel.png?size=40" width="20" align="center"/>&nbsp; <b>ZITADEL</b> &nbsp;·&nbsp; 1 merged</summary>
+<br/>
 
 | Repo | Pull request | Merged |
-|---|---|---|
+|:--|:--|:--:|
 | `passwap` | [fix(sha2): compare effective rounds in Hasher.Verify](https://github.com/zitadel/passwap/pull/118) | 2026-12-11 |
 
----
+<sub><a href="https://github.com/search?q=author%3Arahulsjha+is%3Apr+is%3Amerged+org%3Azitadel&type=pullrequests">View all ZITADEL PRs on GitHub →</a></sub>
+</details>
 
-## 📁 Projects
 
-### ⚖️ LawFlow — Contract Lifecycle Management (CLM) platform
+<br/>
 
-An AI-powered, multi-tenant platform for drafting, reviewing, approving and signing contracts, end to end.
+## 📊 GitHub activity
 
-<p>
-<a href="https://www.loom.com/share/a76f2962b644499bab5945018676c08a"><img src="https://img.shields.io/badge/▶_Demo-Loom-625DF5?style=for-the-badge&logo=loom&logoColor=white"/></a>
-<a href="https://verdant-douhua-1148be.netlify.app"><img src="https://img.shields.io/badge/Live_App-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/></a>
-<a href="https://lawflow-267708864896.asia-south1.run.app/api/docs/"><img src="https://img.shields.io/badge/API_Docs-Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black"/></a>
-<a href="https://github.com/rahulsjha/Contracts-Life-Cycle-Management-Frontend"><img src="https://img.shields.io/badge/Frontend-Repo-181717?style=for-the-badge&logo=github"/></a>
-<a href="https://github.com/rahulsjha/Contracts-Life-Cycle-Management-Backend"><img src="https://img.shields.io/badge/Backend-Repo-181717?style=for-the-badge&logo=github"/></a>
-</p>
+<div align="center">
+<img src="https://streak-stats.demolab.com?user=rahulsjha&theme=tokyonight&hide_border=true"/>
+</div>
 
-| Area | What I built |
-|---|---|
-| **Contracts** | Create and edit in a Tiptap rich-text editor, template and clause library with variables, immutable version snapshots with diff view, PDF viewer and PDF generation, OCR for scanned files, PII redaction |
-| **AI analysis** (async, Celery) | Metadata extraction (parties, dates, jurisdiction), clause classification, obligation extraction, summaries with risk flags, similar-clause detection (Gemini) |
-| **Search** | Semantic search with pgvector + VoyageAI legal embeddings, plus full-text search with filters and saved searches |
-| **Workflows** | Multi-stage approval chains with role-based routing and escalation, contract state machine (draft → review → approved → signed → archived), digital signatures with an audit trail |
-| **Security** | Multi-tenant isolation, JWT with refresh + Google OAuth + OTP, five-role RBAC |
-| **Ops** | Docker, CI/CD, Cloud Run (API) + Netlify (app), OpenTelemetry traces, Prometheus metrics, Cloudflare R2 storage |
-
-**Stack:** Next.js 16 · React 19 · TypeScript · Tailwind · Django REST Framework · PostgreSQL (pgvector) · Redis · Celery · Gemini · VoyageAI · Docker · GCP Cloud Run
-
-### 🤖 AI products I work on with early teams (part-time)
-
-| Product | What I build | Link |
-|---|---|---|
-| **Context.dev** | LLM web-to-structured-data extraction with Playwright, Redis task queues, rate limiting and proxy rotation | [Site](https://context.dev) · [▶ Demo](https://drive.google.com/file/d/1YjxyhGkFc4yosOqddhHbuU7Ijy6Jjr43/view?usp=drive_link) |
-| **Kipps.AI** | RAG voice and WhatsApp agents on LangGraph; lead portal on Next.js + Node.js with HubSpot / Salesforce sync | [Site](https://kipps.ai) |
-| **Lokuma** | MCP servers that expose design tools to coding agents through strictly validated JSON-schema APIs | [Site](https://lokuma.ai/design-agent) |
-
-<p align="center"><img src="https://streak-stats.demolab.com?user=rahulsjha&theme=nightowl" alt="GitHub streak" /></p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer"/>
