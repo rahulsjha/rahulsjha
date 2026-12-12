@@ -246,6 +246,35 @@ I build production backend services, data pipelines and AI agents. Most recently
 
 ## 📁 Projects
 
-- **Contracts Life Cycle Management** — contract workflow platform: Next.js + TypeScript frontend, Django backend with PostgreSQL, Redis and Celery for async analysis. [Frontend](https://github.com/rahulsjha/Contracts-Life-Cycle-Management-Frontend) · [Backend](https://github.com/rahulsjha/Contracts-Life-Cycle-Management-Backend) · [Demo](https://www.loom.com/share/a76f2962b644499bab5945018676c08a)
+### ⚖️ LawFlow — Contract Lifecycle Management (CLM) platform
+
+An AI-powered, multi-tenant platform for drafting, reviewing, approving and signing contracts, end to end.
+
+<p>
+<a href="https://www.loom.com/share/a76f2962b644499bab5945018676c08a"><img src="https://img.shields.io/badge/▶_Demo-Loom-625DF5?style=for-the-badge&logo=loom&logoColor=white"/></a>
+<a href="https://verdant-douhua-1148be.netlify.app"><img src="https://img.shields.io/badge/Live_App-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/></a>
+<a href="https://lawflow-267708864896.asia-south1.run.app/api/docs/"><img src="https://img.shields.io/badge/API_Docs-Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black"/></a>
+<a href="https://github.com/rahulsjha/Contracts-Life-Cycle-Management-Frontend"><img src="https://img.shields.io/badge/Frontend-Repo-181717?style=for-the-badge&logo=github"/></a>
+<a href="https://github.com/rahulsjha/Contracts-Life-Cycle-Management-Backend"><img src="https://img.shields.io/badge/Backend-Repo-181717?style=for-the-badge&logo=github"/></a>
+</p>
+
+| Area | What I built |
+|---|---|
+| **Contracts** | Create and edit in a Tiptap rich-text editor, template and clause library with variables, immutable version snapshots with diff view, PDF viewer and PDF generation, OCR for scanned files, PII redaction |
+| **AI analysis** (async, Celery) | Metadata extraction (parties, dates, jurisdiction), clause classification, obligation extraction, summaries with risk flags, similar-clause detection (Gemini) |
+| **Search** | Semantic search with pgvector + VoyageAI legal embeddings, plus full-text search with filters and saved searches |
+| **Workflows** | Multi-stage approval chains with role-based routing and escalation, contract state machine (draft → review → approved → signed → archived), digital signatures with an audit trail |
+| **Security** | Multi-tenant isolation, JWT with refresh + Google OAuth + OTP, five-role RBAC |
+| **Ops** | Docker, CI/CD, Cloud Run (API) + Netlify (app), OpenTelemetry traces, Prometheus metrics, Cloudflare R2 storage |
+
+**Stack:** Next.js 16 · React 19 · TypeScript · Tailwind · Django REST Framework · PostgreSQL (pgvector) · Redis · Celery · Gemini · VoyageAI · Docker · GCP Cloud Run
+
+### 🤖 AI products I work on with early teams (part-time)
+
+| Product | What I build | Link |
+|---|---|---|
+| **Context.dev** | LLM web-to-structured-data extraction with Playwright, Redis task queues, rate limiting and proxy rotation | [Site](https://context.dev) · [▶ Demo](https://drive.google.com/file/d/1YjxyhGkFc4yosOqddhHbuU7Ijy6Jjr43/view?usp=drive_link) |
+| **Kipps.AI** | RAG voice and WhatsApp agents on LangGraph; lead portal on Next.js + Node.js with HubSpot / Salesforce sync | [Site](https://kipps.ai) |
+| **Lokuma** | MCP servers that expose design tools to coding agents through strictly validated JSON-schema APIs | [Site](https://lokuma.ai/design-agent) |
 
 <p align="center"><img src="https://streak-stats.demolab.com?user=rahulsjha&theme=nightowl" alt="GitHub streak" /></p>
